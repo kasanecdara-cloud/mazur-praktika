@@ -1,0 +1,419 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Прорыв в продажах — мастер-класс Алексея Мазура</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="grain" aria-hidden="true"></div>
+
+  <header class="topbar">
+    <a class="brand" href="#top">
+      <span class="brand-mark">П</span>
+      <span>ПРОРЫВ<i>В ПРОДАЖАХ</i></span>
+    </a>
+    <a class="top-link" href="#program">Программа</a>
+    <a class="top-cta js-book" href="#booking-modal">Участвовать <span>↗</span></a>
+  </header>
+
+  <main id="top">
+    <section class="section-wrap hero">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="eyebrow-line"></span>ОНЛАЙН · ПРАКТИЧЕСКИЙ МАСТЕР-КЛАСС</div>
+        <h1>Ты проводишь встречи, а в ответ слышишь «я подумаю». <em>Разберём, где именно ты теряешь сделку.</em></h1>
+        <p class="hero-lead">Онлайн мастер-класс по продажам для экспертов и предпринимателей. Конкретные инструменты, разбор реальных ситуаций, без воды.</p>
+
+        <div class="hero-facts">
+          <div>
+            <span>ДАТА И ВРЕМЯ</span>
+            <strong id="hero-date">17 декабря · 19:00 МСК</strong>
+          </div>
+          <div>
+            <span>ФОРМАТ</span>
+            <strong>Онлайн · 2,5–3 часа</strong>
+          </div>
+          <div>
+            <span>ГРУППА</span>
+            <strong>До 12 участников</strong>
+          </div>
+        </div>
+
+        <div class="hero-actions">
+          <button class="btn btn-primary js-book" type="button">Забронировать место за 990 ₽ <b>↗</b></button>
+          <div class="seats-box">
+            <div class="seats-note"><span class="live-dot"></span><span id="seats-label">Осталось 4 места из 12</span></div>
+            <div class="seats-track" aria-hidden="true"><div class="seats-fill" id="seats-bar" style="width:67%"></div></div>
+          </div>
+        </div>
+        <p class="micro-note">Место закрепляется после оплаты · Без записи</p>
+      </div>
+
+      <div class="hero-visual">
+        <div class="photo-frame">
+          <img src="hero.jpg" alt="Алексей Мазур выступает с микрофоном">
+          <div class="photo-caption">
+            <span>ВЕДУЩИЙ МАСТЕР-КЛАССА</span>
+            <strong>Алексей Мазур</strong>
+          </div>
+        </div>
+        <div class="floating-stamp">
+          <span>12</span>
+          <small>мест<br>в группе</small>
+        </div>
+        <div class="vertical-label">SALES · MINDSET · PRACTICE</div>
+      </div>
+
+      <div class="hero-bottomline">
+        <span>01 / 10</span>
+        <span>ПЕРЕСТАНЬ ТЕРЯТЬ СДЕЛКИ НА ВСТРЕЧАХ</span>
+        <span>ЛИСТАЙТЕ ВНИЗ ↓</span>
+      </div>
+    </section>
+
+    <section class="section-wrap section-pad">
+      <div class="section-kicker">02 — УЗНАВАНИЕ</div>
+      <div class="section-heading">
+        <h2>Это про тебя, <em>если...</em></h2>
+        <p>Иногда дело не в количестве действий. А в том, что происходит в ключевой момент общения с клиентом.</p>
+      </div>
+
+      <div class="pain-grid">
+        <article class="pain-card">
+          <span class="card-num">01</span>
+          <span class="card-symbol">↗</span>
+          <p>Ты делаешь много: посты, рилсы, обучения, созвоны, мероприятия. А результата, которого хочется, — нет.</p>
+        </article>
+        <article class="pain-card">
+          <span class="card-num">02</span>
+          <span class="card-symbol">“ ”</span>
+          <p>Клиент задаёт вопросы, кивает, соглашается. А в конце — «я подумаю». И пропадает.</p>
+        </article>
+        <article class="pain-card">
+          <span class="card-num">03</span>
+          <span class="card-symbol">₽</span>
+          <p>Называешь цену и начинаешь оправдываться, хотя знаешь, что услуга стоит этих денег.</p>
+        </article>
+        <article class="pain-card pain-card-wide">
+          <span class="card-num">04</span>
+          <span class="card-symbol">◎</span>
+          <p>Боишься показаться навязчивым. Поэтому не дожимаешь и теряешь сделки.</p>
+        </article>
+        <article class="pain-card pain-card-wide">
+          <span class="card-num">05</span>
+          <span class="card-symbol">⌁</span>
+          <p>Проводишь встречи, но не понимаешь, на каком именно этапе клиент решил не покупать.</p>
+        </article>
+      </div>
+
+      <div class="recognition-bottom">
+        <span class="gold-mark">✳</span>
+        <strong>Если узнал себя хотя бы в двух пунктах — этот МК для тебя.</strong>
+      </div>
+
+      <div class="visual-block">
+        <div class="section-kicker">ВИЗУАЛИЗАЦИЯ · МЕХАНИКА СДЕЛКИ</div>
+        <div class="funnel-compare">
+          <div class="funnel-col funnel-bad">
+            <span>КАК ОБЫЧНО ПРОХОДИТ ВСТРЕЧА</span>
+            <div class="funnel-steps">
+              <div class="f-step">1. Знакомство и польза без фокуса на решении</div>
+              <div class="f-arrow">↓</div>
+              <div class="f-step">2. Назвали цену с неуверенностью и оправданием</div>
+              <div class="f-arrow">↓</div>
+              <div class="f-step f-lost">✕ «Я подумаю» → Сделка потеряна</div>
+            </div>
+          </div>
+          <div class="funnel-col funnel-good">
+            <span>ЧТО ВЫСТРОИМ НА МАСТЕР-КЛАССЕ</span>
+            <div class="funnel-steps">
+              <div class="f-step">1. Точная диагностика запроса и ценности</div>
+              <div class="f-arrow">↓</div>
+              <div class="f-step">2. Спокойная и уверенная подача стоимости</div>
+              <div class="f-arrow">↓</div>
+              <div class="f-step f-win">✓ Разбор реальных сомнений → Оплата</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="difference section-pad">
+      <div class="section-wrap difference-layout">
+        <div>
+          <div class="section-kicker">03 — ПОДХОД</div>
+          <h2>Почему этот МК <em>не похож на другие</em></h2>
+        </div>
+        <div class="difference-text">
+          <p class="large-copy">Можно знать скрипты, воронки и техники закрытия сделок — и всё равно терять клиентов.</p>
+          <p>Обучение даёт знания. Но знания без практики и работы с мышлением часто остаются заметками в телефоне. Количество действий не равно результату: можно годами бегать по кругу и не сделать прорыв.</p>
+          <p>На мастер-классе не будет трёхчасовой лекции. Разберём конкретные ситуации, возражения и фразы, которые можно применить уже на следующей встрече. Затронем мышление — не в отрыве от продаж, а там, где оно влияет на результат.</p>
+          <div class="quote-panel">
+            <span>КЛЮЧЕВАЯ МЫСЛЬ</span>
+            <blockquote>«Я не учу продавать. Я помогаю убрать то, что мешает тебе продавать, хотя ты всё умеешь».</blockquote>
+            <small>АЛЕКСЕЙ МАЗУР</small>
+          </div>
+          <button class="text-cta js-book" type="button">Хочу разобраться в своих продажах <span>↗</span></button>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-wrap section-pad" id="program">
+      <div class="section-kicker">04 — СОДЕРЖАНИЕ</div>
+      <div class="section-heading">
+        <h2>Что будет <em>на мастер-классе</em></h2>
+        <p>Пять практических тем — от структуры встречи до конкретных решений, которые помогут не терять клиента.</p>
+      </div>
+
+      <div class="program-list">
+        <article class="program-row">
+          <span class="program-number">01</span>
+          <div>
+            <h3>Структура продающей встречи</h3>
+            <p>Шаги, которые ведут клиента от «интересно» до «оплачено». Где ты теряешь контроль и как его вернуть.</p>
+          </div>
+          <span class="program-arrow">↗</span>
+        </article>
+        <article class="program-row">
+          <span class="program-number">02</span>
+          <div>
+            <h3>«Я подумаю» — что делать в этот момент</h3>
+            <p>Почему это часто не настоящее возражение. Как найти реальную причину сомнения и перевести разговор в конструктивное русло.</p>
+          </div>
+          <span class="program-arrow">↗</span>
+        </article>
+        <article class="program-row">
+          <span class="program-number">03</span>
+          <div>
+            <h3>Как называть цену и не оправдываться</h3>
+            <p>Почему клиент считывает неуверенность и что изменить, чтобы спокойно говорить о стоимости своей работы.</p>
+          </div>
+          <span class="program-arrow">↗</span>
+        </article>
+        <article class="program-row">
+          <span class="program-number">04</span>
+          <div>
+            <h3>Ошибки, которые убивают сделку</h3>
+            <p>Разберём реальные ситуации участников и найдём момент, в котором срывается продажа.</p>
+          </div>
+          <span class="program-arrow">↗</span>
+        </article>
+        <article class="program-row">
+          <span class="program-number">05</span>
+          <div>
+            <h3>Как перестать бегать по кругу и сделать прорыв</h3>
+            <p>Почему множество действий не дают результата и что изменить, чтобы каждое действие приближало к сделке.</p>
+          </div>
+          <span class="program-arrow">↗</span>
+        </article>
+      </div>
+
+      <div class="practice-note">
+        <span class="practice-icon">✳</span>
+        <div>
+          <strong>Это будет живая работа, а не просмотр вебинара.</strong>
+          <p>Можно принести свою ситуацию — разберём её вместе.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="expert section-pad">
+      <div class="section-wrap expert-layout">
+        <div class="expert-photo-wrap">
+          <img src="host.jpg" alt="Алексей Мазур — эксперт по продажам">
+          <div class="expert-photo-tag">ЭКСПЕРТ · ПРЕДПРИНИМАТЕЛЬ · ПСИХОЛОГИЯ</div>
+        </div>
+        <div class="expert-copy">
+          <div class="section-kicker">05 — ВЕДУЩИЙ</div>
+          <h2>Алексей <em>Мазур</em></h2>
+          <p class="expert-role">Предприниматель, эксперт по продажам. Магистр психологии.</p>
+          <p>15 лет в продажах и бизнесе. Прошёл взлёты, падения и банкротство. Работал с экспертами помогающих профессий: психологами, коучами, консультантами.</p>
+          <ul class="credentials">
+            <li>Спикер и партнёр Сбербанка, университетов МСП и «Синергии»</li>
+            <li>Наставник бизнес-клуба «Терра»</li>
+            <li>Эксперт на Первом канале</li>
+            <li>Автор Telegram-канала «Честно о продажах»</li>
+          </ul>
+          <div class="expert-signature">«Я не учу продавать. Я помогаю убрать то, что мешает тебе продавать, хотя ты всё умеешь».</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-wrap section-pad">
+      <div class="section-kicker">06 — ФОРМАТ</div>
+      <div class="section-heading">
+        <h2>Как всё <em>будет</em></h2>
+        <p>Камерная группа, чтобы у каждого была возможность задать вопрос и разобрать свою ситуацию.</p>
+      </div>
+
+      <div class="format-grid">
+        <div class="format-card">
+          <span>ФОРМАТ</span>
+          <strong>Онлайн</strong>
+          <small>Подключение из любой точки</small>
+        </div>
+        <div class="format-card">
+          <span>ДАТА И ВРЕМЯ</span>
+          <strong id="format-date">17 декабря · 19:00 МСК</strong>
+          <small>Время указано по Москве</small>
+        </div>
+        <div class="format-card">
+          <span>ДЛИТЕЛЬНОСТЬ</span>
+          <strong>2,5–3 часа</strong>
+          <small>С практикой и разборами</small>
+        </div>
+        <div class="format-card">
+          <span>УЧАСТНИКИ</span>
+          <strong>12 человек</strong>
+          <small>Небольшая рабочая группа</small>
+        </div>
+      </div>
+
+      <div class="no-record">
+        <span class="no-record-icon">◉</span>
+        <div>
+          <strong>Записи не будет</strong>
+          <p>Это живая работа. Важно быть включённым в процесс и участвовать в разборах здесь и сейчас.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="reviews section-pad">
+      <div class="section-wrap">
+        <div class="section-kicker">07 — ОБРАТНАЯ СВЯЗЬ</div>
+        <div class="section-heading">
+          <h2>Что говорят <em>те, кто уже был</em></h2>
+        </div>
+
+        <div class="review-shell">
+          <div class="review-video">
+            <video controls preload="metadata" playsinline src="review.mp4">
+              Ваш браузер не поддерживает видео.
+            </video>
+          </div>
+          <div class="review-caption">
+            <span>ВИДЕООТЗЫВ</span>
+            <strong>Живой опыт участников</strong>
+            <small>Видео загружено из материалов мастер-класса</small>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="price-section section-pad">
+      <div class="section-wrap price-layout">
+        <div>
+          <div class="section-kicker">08 — УЧАСТИЕ</div>
+          <h2>Инвестиция <em>в твои продажи</em></h2>
+          <p class="price-intro">Это самостоятельный мастер-класс, а не бесплатная презентация следующего продукта. Ты приходишь за конкретными инструментами и разборами, которые можно применить в работе.</p>
+          <div class="price-reasons">
+            <div><span>01</span>Практика вместо длинной лекции</div>
+            <div><span>02</span>Разбор твоих ситуаций и возражений</div>
+            <div><span>03</span>Камерная группа до 12 человек</div>
+          </div>
+        </div>
+
+        <div class="price-card">
+          <span class="price-label">СТОИМОСТЬ УЧАСТИЯ</span>
+          <div class="price-value">990 <small>₽</small></div>
+          <div class="price-divider"></div>
+          <p>Онлайн · 2,5–3 часа<br><strong>12 мест в группе</strong></p>
+          <button class="btn btn-primary btn-full js-book" type="button">Забронировать место <b>↗</b></button>
+          <span class="price-foot">Бронирование подтверждается после оплаты.</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-wrap section-pad">
+      <div class="faq-layout">
+        <div>
+          <div class="section-kicker">09 — FAQ</div>
+          <h2>Частые <em>вопросы</em></h2>
+        </div>
+        <div class="faq-list">
+          <details>
+            <summary>Это тренинг по продажам?<span>+</span></summary>
+            <p>Нет. Это мастер-класс: один вечер, конкретные инструменты и разборы. Без длинных лекций.</p>
+          </details>
+          <details>
+            <summary>У меня нет опыта в продажах. Подойдёт?<span>+</span></summary>
+            <p>Да. Если ты эксперт, предприниматель или консультант и хочешь продавать спокойнее и увереннее — мастер-класс будет полезен.</p>
+          </details>
+          <details>
+            <summary>Будет ли запись?<span>+</span></summary>
+            <p>Нет. Это живая работа с участниками. Запись не предусмотрена.</p>
+          </details>
+          <details>
+            <summary>Можно оплатить позже?<span>+</span></summary>
+            <p>Место закрепляется после оплаты. Если нужна помощь с оплатой, свяжись с организатором до оформления.</p>
+          </details>
+          <details>
+            <summary>Как попасть на мастер-класс?<span>+</span></summary>
+            <p>Нажми на кнопку бронирования, заполни короткую анкету и перейди к оплате 990 ₽ через Robokassa.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section class="final-cta section-pad">
+      <div class="section-wrap final-inner">
+        <div class="section-kicker">10 — ТВОЙ СЛЕДУЮЩИЙ ШАГ</div>
+        <h2>Ты можешь продолжать бегать по кругу. <em>А можешь разобраться, где теряешь сделку.</em></h2>
+        <p>Один мастер-класс. Конкретные инструменты. Разбор твоих ситуаций. Без воды.</p>
+        <button class="btn js-book" type="button">Забронировать место за 990 ₽ <b>↗</b></button>
+        <div class="final-meta">
+          <span>ОНЛАЙН</span>·<span>2,5–3 ЧАСА</span>·<span>12 УЧАСТНИКОВ</span>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <a class="brand" href="#top"><span class="brand-mark">П</span><span>ПРОРЫВ<i>В ПРОДАЖАХ</i></span></a>
+    <span>© Алексей Мазур · Мастер-класс по продажам</span>
+    <a href="#top">Наверх ↑</a>
+  </footer>
+
+  <div class="modal" id="booking-modal" aria-hidden="true">
+    <div class="modal-backdrop" data-close></div>
+    <div class="modal-panel" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+      <button class="modal-close" type="button" data-close aria-label="Закрыть">×</button>
+      <div class="section-kicker">ПОСЛЕДНИЙ ШАГ</div>
+      <h2 id="modal-title">Перед оплатой <em>заполни анкету</em></h2>
+      <p class="modal-intro">Оставь контакты, чтобы мы могли связаться с тобой по организационным вопросам мастер-класса.</p>
+
+      <form id="booking-form">
+        <label>
+          Фамилия и имя
+          <input type="text" name="fullName" placeholder="Иван Иванов" required>
+        </label>
+        <label>
+          Ник в Telegram
+          <input type="text" name="telegram" placeholder="@username" required>
+        </label>
+        <label>
+          Номер телефона
+          <input type="tel" name="phone" placeholder="+7 (999) 123-45-67" required>
+        </label>
+        <label>
+          E-mail
+          <input type="email" name="email" placeholder="name@example.com" required>
+        </label>
+        <label class="consent">
+          <input type="checkbox" name="consent" required>
+          <span>Согласен(на) на обработку указанных контактных данных для связи по поводу участия в мастер-классе.</span>
+        </label>
+        <p class="form-error" id="form-error" role="alert"></p>
+        <button class="btn btn-primary btn-full" type="submit">Перейти к оплате 990 ₽ <b>↗</b></button>
+        <p class="form-note">После заполнения анкеты откроется защищённая страница оплаты Robokassa.</p>
+      </form>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
