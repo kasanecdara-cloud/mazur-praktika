@@ -200,10 +200,34 @@
     <div class="container footer-row">
       <span>Онлайн-мастер-класс Алексея Мазура · 2026</span>
       <a href="#top">Наверх ↑</a>
- <div class="modal-dialog" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
-  </footer>
-
-  <!-- Модальное окно анкеты -->
   <div class="modal" id="bookingModal" aria-hidden="true">
     <div class="modal-backdrop js-close-modal"></div>
     <div class="modal-dialog" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button class="modal-close js-close-modal" type="button" aria-label="Закрыть">×</button>
+      <h3 id="modalTitle">Перед оплатой заполни анкету</h3>
+      <p class="modal-desc">Укажи контакты для связи перед мастер-классом, затем откроется страница оплаты.</p>
+      <form id="bookingForm">
+        <label>
+          <span>Фамилия и имя *</span>
+          <input type="text" name="fullName" required placeholder="Иванова Анна" />
+        </label>
+        <label>
+          <span>Ник в Telegram *</span>
+          <input type="text" name="telegram" required placeholder="@username" />
+        </label>
+        <label>
+          <span>Номер телефона *</span>
+          <input type="tel" name="phone" required placeholder="+7 (999) 000-00-00" />
+        </label>
+        <label>
+          <span>E-mail *</span>
+          <input type="email" name="email" required placeholder="name@example.ru" />
+        </label>
+        <button class="btn btn-full" type="submit">Перейти к оплате 990 ₽</button>
+      </form>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
