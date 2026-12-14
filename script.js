@@ -1,24 +1,60 @@
-// Accessible reveal-on-scroll and a single-open FAQ accordion.
-(() => {
-  const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  const revealTargets = document.querySelectorAll('.intro, .dark-inner, .program, .outcomes, .host, .details, .price, .faq, .final-cta');
-  if (!reduceMotion && 'IntersectionObserver' in window) {
-    revealTargets.forEach((el) => el.classList.add('reveal'));
-    const observer = new IntersectionObserver((entries, currentObserver) => {
-      entries.forEach((entry) => {
-        if (entry.isIntersecting) {
-          entry.target.classList.add('is-visible');
-          currentObserver.unobserve(entry.target);
-        }
-      });
-    }, { threshold: 0.12 });
-    revealTargets.forEach((el) => observer.observe(el));
+document.addEventListener('DOMContentLoaded', () => {
+  const ROBOKASSA_URL = 'https://robokassa.ru';
+  const modal = document.getElementById('bookingModal');
+  const form = document.getElementById('bookingForm');
+
+  const openModal = () => {
+    modal.classList.add('open');
+    modal.setAttribute('aria-hidden', 'false');
+  };
+
+  const closeModal = () => {
+    modal.classList.remove('open');
+    modal.setAttribute('aria-hidden', 'true');
+  };
+
+  document.querySelectorAll('.js-open-modal').forEach((btn) => {
+    btn.addEventListener('click', openModal);
+  });
+
+  document.querySelectorAll('.js-close-modal').forEach((el) => {
+    el.addEventListener('click', closeModal);
+  });
+
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape' && modal.classList.contains('open')) closeModal();
+  });
+
+  if (form) {
+    form.addEventListener('submit', (e) => {
+      e.preventDefault();
+      const lead = {
+        fullName: form.fullName.value.trim(),
+        telegram: form.telegram.value.trim(),
+        phone: form.phone.value.trim(),
+        email: form.email.value.trim(),
+        createdAt: new Date().toISOString()
+      };
+      localStorage.setItem('mazur_mk_lead', JSON.stringify(lead));
+      window.location.href = ROBOKASSA_URL;
+    });
   }
 
-  const questions = [...document.querySelectorAll('.faq details')];
-  questions.forEach((item) => {
-    item.addEventListener('toggle', () => {
-      if (item.open) questions.forEach((other) => { if (other !== item) other.open = false; });
-    });
+  const observer = new IntersectionObserver(
+    (entries) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+          observer.unobserve(entry.target);
+        }
+      });
+    },
+    { threshold: 0.1 }
+  );
+
+  document.querySelectorAll('.section').forEach((sec) => {
+    sec.classList.add('reveal');
+    observer.observe(sec);
   });
-})();
+});
+
