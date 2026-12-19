@@ -565,6 +565,13 @@
       line-height: 1.2;
     }
 
+    /* Reviews */
+    .reviews-stack {
+      display: flex;
+      flex-direction: column;
+      gap: 24px;
+    }
+
     .review-card {
       background: var(--bg-card);
       border: 1px solid var(--border-strong);
@@ -574,6 +581,73 @@
       grid-template-columns: 260px 1fr;
       gap: 36px;
       align-items: center;
+    }
+
+    .review-text-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 24px;
+      padding: 36px;
+      transition: border-color var(--transition);
+    }
+
+    .review-text-card:hover {
+      border-color: var(--border-strong);
+    }
+
+    .review-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      margin-bottom: 20px;
+      flex-wrap: wrap;
+    }
+
+    .review-person {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+
+    .review-avatar {
+      width: 46px;
+      height: 46px;
+      border-radius: 50%;
+      background: rgba(212, 175, 110, 0.14);
+      border: 1px solid var(--border-strong);
+      color: var(--gold-light);
+      font-family: 'Manrope', sans-serif;
+      font-weight: 700;
+      font-size: 17px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .review-badge {
+      padding: 6px 12px;
+      border-radius: 999px;
+      background: rgba(212, 175, 110, 0.08);
+      border: 1px solid var(--border);
+      color: var(--gold-light);
+      font-size: 12px;
+      font-weight: 500;
+    }
+
+    .review-body {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      font-size: 16px;
+      line-height: 1.65;
+      color: var(--text);
+    }
+
+    .review-highlight {
+      color: var(--gold-light);
+      font-weight: 500;
     }
 
     .video-circle-wrap {
@@ -998,6 +1072,7 @@
       .pricing-box,
       .pain-box,
       .review-card,
+      .review-text-card,
       .modal {
         padding: 24px 20px;
       }
@@ -1021,7 +1096,7 @@
         <a href="#results">Результаты</a>
         <a href="#program">Программа</a>
         <a href="#speaker">Ведущий</a>
-        <a href="#review">Отзыв</a>
+        <a href="#review">Отзывы</a>
         <a href="#faq">Вопросы</a>
       </nav>
       <button type="button" class="btn-header open-reg-modal">Участие — 990 ₽</button>
@@ -1258,24 +1333,44 @@
 
     <section id="review">
       <div class="container">
-        <div class="section-kicker">Отзыв участниц</div>
+        <div class="section-kicker">Отзывы участников</div>
         <h2 class="section-title">Впечатления после мастер-класса</h2>
-        <p class="section-lead">Живой видеоотзыв участниц практической встречи с Алексеем Мазуром.</p>
+        <p class="section-lead">Реальные отклики участников после живых встреч по продажам с Алексеем Мазуром.</p>
 
-        <div class="review-card">
-          <div class="video-circle-wrap">
-            <video id="reviewVideo" controls playsinline preload="metadata" src="review-circle.mp4"></video>
-            <div id="videoFallback" class="video-fallback">
-              <strong>Видеоотзыв (review-circle.mp4)</strong>
-              <span>Загрузите файл review-circle.mp4 в корень репозитория рядом с index.html, чтобы включить плеер.</span>
+        <div class="reviews-stack">
+          <div class="review-card">
+            <div class="video-circle-wrap">
+              <video id="reviewVideo" controls playsinline preload="metadata" src="review-circle.mp4"></video>
+              <div id="videoFallback" class="video-fallback">
+                <strong>Видеоотзыв (review-circle.mp4)</strong>
+                <span>Загрузите файл review-circle.mp4 в корень репозитория рядом с index.html, чтобы включить плеер.</span>
+              </div>
+            </div>
+            <div>
+              <p class="review-quote">
+                «За 2,5 часа ты прямо разложил стратегии продаж — очень много умного и полезного. Я поняла, где были мои проблемки и как их решить. Всё доступным языком, без воды».
+              </p>
+              <div class="review-author">Ася и участница мастер-класса</div>
+              <div class="review-meta">Видеоотзыв после прохождения 2,5-часового мастер-класса</div>
             </div>
           </div>
-          <div>
-            <p class="review-quote">
-              «За 2,5 часа ты прямо разложил стратегии продаж — очень много умного и полезного. Я поняла, где были мои проблемки и как их решить. Всё доступным языком, без воды».
-            </p>
-            <div class="review-author">Ася и участница мастер-класса</div>
-            <div class="review-meta">Видеоотзыв после прохождения 2,5-часового мастер-класса</div>
+
+          <div class="review-text-card">
+            <div class="review-header">
+              <div class="review-person">
+                <div class="review-avatar">ES</div>
+                <div>
+                  <div class="review-author">Elena S</div>
+                  <div class="review-meta">Отзыв участницы в чате после встречи по продажам</div>
+                </div>
+              </div>
+              <span class="review-badge">Сообщение из Telegram-чата</span>
+            </div>
+            <div class="review-body">
+              <p>«Доброе утро. Вчера была на встрече по продажам. Сейчас не буду в чате всем долго рассказывать. Скажу одно: если вы не знаете того, о чём говорил Алексей, то просто перестаньте заниматься своим бизнесом — это будет мучение.</p>
+              <p><span class="review-highlight">Всего 1000 ₽ сходить проверить: я всё делаю правильно или нет.</span> За такие смешные деньги не прийти и не узнать базу, которая просто как обувь для предпринимателя (можно и босиком, но зачем).</p>
+              <p>Даже если ты прочитал 500 книг о продажах. Алексей делится опытом, а это бесценно. Хрен кто с вами им поделится ещё. Поэтому Алексею спасибо. Всем: вместо этих бестолковых нетворкингов, где ты на 3 круга слушаешь чужие презентации, идите и получите реально рабочий инструмент. Сори, что грубо, но тут никак больше».</p>
+            </div>
           </div>
         </div>
       </div>
