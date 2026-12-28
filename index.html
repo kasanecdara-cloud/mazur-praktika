@@ -3,31 +3,32 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Офлайн-мастер-класс Алексея Мазура — 25 декабря в 14:00</title>
-  <meta name="description" content="Практический офлайн-мастер-класс Алексея Мазура 25 декабря в 14:00. Разберись, почему клиенты не принимают решение, научись уверенно проводить встречи и доводить переговоры до оплаты." />
+  <title>Практический офлайн-мастер-класс Алексея Мазура — 9 января</title>
+  <meta name="description" content="Клиенты говорят «Я подумаю» — и исчезают? Практический офлайн-мастер-класс Алексея Мазура 9 января в 14:00. До 12 участников. Стоимость участия — 990 ₽." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Manrope:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet" />
   <style>
     :root {
-      --bg: #0c0c0e;
-      --bg-elevated: #141418;
-      --bg-card: #18181d;
-      --bg-card-hover: #1f1f26;
-      --border: rgba(212, 175, 110, 0.18);
-      --border-strong: rgba(212, 175, 110, 0.42);
-      --text: #f5f2eb;
-      --text-muted: #b0aba0;
-      --text-soft: #858077;
-      --gold: #d4af6e;
-      --gold-light: #e7ca91;
-      --gold-dark: #9c7a3e;
-      --danger: #e57373;
-      --success: #6fcf97;
-      --radius: 18px;
-      --radius-sm: 12px;
-      --container: 1160px;
-      --transition: 0.25s cubic-bezier(0.22, 1, 0.36, 1);
+      --bg-primary: #0b0b0c;
+      --bg-secondary: #121215;
+      --bg-card: #16161a;
+      --bg-card-hover: #1c1c21;
+      --border-subtle: rgba(255, 255, 255, 0.08);
+      --border-gold: rgba(201, 169, 110, 0.35);
+      --text-primary: #f5f3ef;
+      --text-secondary: #b0aca4;
+      --text-muted: #78746d;
+      --gold: #c9a96e;
+      --gold-light: #e0c592;
+      --gold-dark: #a68549;
+      --danger: #e06c6c;
+      --success: #6ec48b;
+      --radius-lg: 20px;
+      --radius-md: 14px;
+      --radius-sm: 10px;
+      --container: 1180px;
+      --transition: 0.28s cubic-bezier(0.22, 1, 0.36, 1);
     }
 
     * {
@@ -38,23 +39,23 @@
 
     html {
       scroll-behavior: smooth;
-      background: var(--bg);
-      color: var(--text);
+      background-color: var(--bg-primary);
+      color: var(--text-primary);
       font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      font-size: 16px;
       line-height: 1.6;
       -webkit-font-smoothing: antialiased;
     }
 
     body {
-      background: radial-gradient(circle at 80% 0%, rgba(212, 175, 110, 0.08), transparent 45%),
-                  radial-gradient(circle at 10% 35%, rgba(212, 175, 110, 0.04), transparent 40%),
-                  var(--bg);
+      background-color: var(--bg-primary);
       overflow-x: hidden;
     }
 
-    h1, h2, h3, .font-heading {
-      font-family: 'Manrope', sans-serif;
+    h1, h2, h3, h4, .font-heading {
+      font-family: 'Manrope', -apple-system, BlinkMacSystemFont, sans-serif;
       letter-spacing: -0.02em;
+      line-height: 1.18;
     }
 
     a {
@@ -62,9 +63,9 @@
       text-decoration: none;
     }
 
-    img {
-      max-width: 100%;
+    img, video {
       display: block;
+      max-width: 100%;
     }
 
     .container {
@@ -74,209 +75,222 @@
       padding: 0 24px;
     }
 
+    /* Header */
     .header {
       position: sticky;
       top: 0;
-      z-index: 40;
-      background: rgba(12, 12, 14, 0.86);
+      z-index: 50;
+      background: rgba(11, 11, 12, 0.86);
       backdrop-filter: blur(14px);
-      border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+      border-bottom: 1px solid var(--border-subtle);
     }
 
     .header-inner {
       display: flex;
       align-items: center;
       justify-content: space-between;
-      height: 72px;
+      min-height: 72px;
       gap: 16px;
     }
 
     .brand {
       display: flex;
       flex-direction: column;
+      gap: 2px;
     }
 
     .brand-name {
       font-family: 'Manrope', sans-serif;
       font-weight: 700;
       font-size: 17px;
-      color: var(--text);
+      color: var(--text-primary);
     }
 
-    .brand-sub {
+    .brand-tag {
       font-size: 11px;
+      letter-spacing: 0.08em;
       text-transform: uppercase;
-      letter-spacing: 0.14em;
       color: var(--gold);
     }
 
     .nav {
       display: flex;
       align-items: center;
-      gap: 24px;
+      gap: 28px;
       font-size: 14px;
-      color: var(--text-muted);
-    }
-
-    .nav a {
-      transition: color var(--transition);
+      color: var(--text-secondary);
     }
 
     .nav a:hover {
-      color: var(--gold-light);
+      color: var(--text-primary);
     }
 
-    .btn-header {
-      padding: 10px 18px;
-      border-radius: 999px;
-      border: 1px solid var(--border-strong);
-      color: var(--gold-light);
-      font-size: 13px;
-      font-weight: 500;
-      background: rgba(212, 175, 110, 0.07);
-      cursor: pointer;
-      transition: all var(--transition);
-      white-space: nowrap;
-    }
-
-    .btn-header:hover {
-      background: var(--gold);
-      color: #111;
-    }
-
-    .btn-primary {
+    /* Buttons */
+    .btn {
       display: inline-flex;
       align-items: center;
       justify-content: center;
       gap: 10px;
-      padding: 18px 32px;
-      min-height: 56px;
-      border-radius: 999px;
-      border: none;
-      background: linear-gradient(135deg, #e5c687 0%, #c69c53 100%);
-      color: #111113;
+      min-height: 52px;
+      padding: 14px 28px;
+      border-radius: var(--radius-sm);
       font-family: 'Manrope', sans-serif;
-      font-size: 16px;
       font-weight: 700;
+      font-size: 15px;
       cursor: pointer;
-      box-shadow: 0 10px 30px rgba(212, 175, 110, 0.22);
-      transition: transform var(--transition), box-shadow var(--transition), filter var(--transition);
+      border: 1px solid transparent;
+      transition: transform var(--transition), background-color var(--transition), box-shadow var(--transition), border-color var(--transition);
+      text-align: center;
+    }
+
+    .btn-primary {
+      background: linear-gradient(135deg, var(--gold-light) 0%, var(--gold) 55%, var(--gold-dark) 100%);
+      color: #0e0d0b;
+      box-shadow: 0 10px 28px rgba(201, 169, 110, 0.22);
     }
 
     .btn-primary:hover {
       transform: translateY(-2px);
-      box-shadow: 0 14px 36px rgba(212, 175, 110, 0.32);
-      filter: brightness(1.04);
+      box-shadow: 0 14px 34px rgba(201, 169, 110, 0.32);
     }
 
     .btn-primary:active {
       transform: translateY(0);
     }
 
+    .btn-outline {
+      background: transparent;
+      border-color: var(--border-gold);
+      color: var(--gold-light);
+      min-height: 44px;
+      padding: 10px 20px;
+      font-size: 14px;
+    }
+
+    .btn-outline:hover {
+      background: rgba(201, 169, 110, 0.08);
+    }
+
+    /* Sections */
+    section {
+      padding: 88px 0;
+      border-bottom: 1px solid var(--border-subtle);
+    }
+
+    .section-eyebrow {
+      display: inline-block;
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--gold);
+      margin-bottom: 14px;
+    }
+
+    .section-title {
+      font-size: clamp(28px, 4vw, 42px);
+      font-weight: 700;
+      color: var(--text-primary);
+      margin-bottom: 16px;
+      max-width: 780px;
+    }
+
+    .section-subtitle {
+      font-size: 17px;
+      color: var(--text-secondary);
+      max-width: 680px;
+      margin-bottom: 44px;
+    }
+
+    /* Hero */
     .hero {
       padding: 64px 0 88px;
+      background: radial-gradient(circle at 80% 20%, rgba(201, 169, 110, 0.09), transparent 52%);
     }
 
     .hero-grid {
       display: grid;
-      grid-template-columns: 1.18fr 0.82fr;
+      grid-template-columns: 1.15fr 0.85fr;
       gap: 48px;
       align-items: center;
     }
 
-    .pill {
+    .hero-badge {
       display: inline-flex;
       align-items: center;
       gap: 8px;
-      padding: 8px 16px;
+      padding: 8px 14px;
       border-radius: 999px;
-      border: 1px solid var(--border-strong);
-      background: rgba(212, 175, 110, 0.07);
+      background: rgba(201, 169, 110, 0.1);
+      border: 1px solid var(--border-gold);
       color: var(--gold-light);
       font-size: 13px;
-      font-weight: 500;
-      letter-spacing: 0.04em;
-      text-transform: uppercase;
+      font-weight: 600;
       margin-bottom: 24px;
     }
 
-    .pill-dot {
-      width: 7px;
-      height: 7px;
-      border-radius: 50%;
-      background: var(--gold);
-    }
-
-    .hero h1 {
-      font-size: clamp(34px, 4.6vw, 54px);
-      line-height: 1.12;
-      font-weight: 700;
-      color: var(--text);
+    .hero-title {
+      font-size: clamp(32px, 4.6vw, 52px);
+      font-weight: 800;
+      color: var(--text-primary);
       margin-bottom: 20px;
-    }
-
-    .hero h1 span {
-      color: var(--gold-light);
+      line-height: 1.12;
     }
 
     .hero-subtitle {
-      font-size: clamp(17px, 1.8vw, 20px);
-      color: var(--text-muted);
-      max-width: 600px;
+      font-size: clamp(17px, 1.8vw, 19px);
+      color: var(--text-secondary);
       margin-bottom: 32px;
-      line-height: 1.55;
+      max-width: 600px;
     }
 
-    .hero-facts {
+    .hero-meta-grid {
       display: grid;
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-      gap: 14px;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 12px;
       margin-bottom: 34px;
     }
 
-    .fact-item {
+    .meta-item {
       background: var(--bg-card);
-      border: 1px solid var(--border);
-      border-radius: var(--radius-sm);
-      padding: 14px 18px;
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-md);
+      padding: 14px 16px;
     }
 
-    .fact-label {
-      font-size: 12px;
+    .meta-label {
+      display: block;
+      font-size: 11px;
       text-transform: uppercase;
       letter-spacing: 0.08em;
-      color: var(--text-soft);
+      color: var(--text-muted);
       margin-bottom: 4px;
     }
 
-    .fact-value {
+    .meta-value {
       font-family: 'Manrope', sans-serif;
-      font-size: 16px;
-      font-weight: 600;
-      color: var(--text);
+      font-weight: 700;
+      font-size: 15px;
+      color: var(--text-primary);
     }
 
-    .fact-value.gold {
-      color: var(--gold-light);
-    }
-
-    .hero-cta-wrap {
+    .hero-actions {
       display: flex;
-      flex-direction: column;
-      align-items: flex-start;
-      gap: 12px;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 18px;
     }
 
     .hero-note {
       font-size: 13px;
-      color: var(--text-soft);
+      color: var(--text-muted);
     }
 
     .hero-media {
       position: relative;
-      border-radius: 24px;
+      border-radius: var(--radius-lg);
       overflow: hidden;
-      border: 1px solid var(--border-strong);
+      border: 1px solid var(--border-gold);
       background: var(--bg-card);
       box-shadow: 0 24px 60px rgba(0, 0, 0, 0.55);
     }
@@ -288,227 +302,216 @@
       object-position: center top;
     }
 
-    .hero-media-caption {
+    .hero-caption {
       position: absolute;
       left: 16px;
       right: 16px;
       bottom: 16px;
       padding: 14px 18px;
-      border-radius: 14px;
-      background: rgba(12, 12, 14, 0.84);
+      border-radius: var(--radius-md);
+      background: rgba(11, 11, 12, 0.88);
       backdrop-filter: blur(10px);
-      border: 1px solid var(--border);
+      border: 1px solid var(--border-subtle);
     }
 
-    .hero-media-caption strong {
-      display: block;
+    .hero-caption-name {
       font-family: 'Manrope', sans-serif;
+      font-weight: 700;
       font-size: 16px;
-      color: var(--text);
+      color: var(--text-primary);
     }
 
-    .hero-media-caption span {
+    .hero-caption-role {
       font-size: 13px;
       color: var(--gold-light);
     }
 
-    section {
-      padding: 84px 0;
-      border-top: 1px solid rgba(255, 255, 255, 0.05);
-    }
-
-    .section-kicker {
-      font-size: 12px;
-      font-weight: 600;
-      text-transform: uppercase;
-      letter-spacing: 0.14em;
-      color: var(--gold);
-      margin-bottom: 10px;
-    }
-
-    .section-title {
-      font-size: clamp(28px, 3.6vw, 40px);
-      line-height: 1.18;
-      font-weight: 700;
-      margin-bottom: 14px;
-    }
-
-    .section-lead {
-      font-size: 17px;
-      color: var(--text-muted);
-      max-width: 680px;
-      margin-bottom: 42px;
-    }
-
-    .audience-grid {
+    /* Audience & Situations */
+    .cards-grid-5 {
       display: grid;
-      grid-template-columns: repeat(3, minmax(0, 1fr));
-      gap: 18px;
-      margin-bottom: 40px;
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      gap: 16px;
+      margin-bottom: 44px;
     }
 
     .audience-card {
       background: var(--bg-card);
-      border: 1px solid var(--border);
-      border-radius: var(--radius);
-      padding: 24px;
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-md);
+      padding: 24px 20px;
       transition: border-color var(--transition), transform var(--transition);
     }
 
     .audience-card:hover {
-      border-color: var(--border-strong);
-      transform: translateY(-2px);
+      border-color: var(--border-gold);
+      transform: translateY(-3px);
     }
 
-    .num-badge {
+    .card-num {
       display: inline-block;
       font-family: 'Manrope', sans-serif;
       font-size: 13px;
       font-weight: 700;
       color: var(--gold);
-      margin-bottom: 10px;
+      margin-bottom: 14px;
     }
 
     .audience-card h3 {
-      font-size: 19px;
-      font-weight: 600;
-      line-height: 1.35;
-    }
-
-    .pain-box {
-      background: linear-gradient(180deg, rgba(24, 24, 29, 0.95), rgba(18, 18, 22, 0.98));
-      border: 1px solid var(--border-strong);
-      border-radius: 22px;
-      padding: 34px;
-    }
-
-    .pain-box h3 {
-      font-size: 22px;
-      margin-bottom: 20px;
-      color: var(--gold-light);
-    }
-
-    .pain-list {
-      list-style: none;
-      display: grid;
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-      gap: 14px 28px;
-    }
-
-    .pain-list li {
-      position: relative;
-      padding-left: 24px;
-      color: var(--text);
-      font-size: 16px;
-    }
-
-    .pain-list li::before {
-      content: "—";
-      position: absolute;
-      left: 0;
-      color: var(--gold);
+      font-size: 18px;
       font-weight: 700;
+      color: var(--text-primary);
     }
 
+    .situations-box {
+      background: var(--bg-secondary);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-lg);
+      padding: 36px;
+    }
+
+    .situations-title {
+      font-size: 22px;
+      font-weight: 700;
+      margin-bottom: 24px;
+      color: var(--text-primary);
+    }
+
+    .situations-list {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 16px;
+      list-style: none;
+    }
+
+    .situations-list li {
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+      padding: 16px 18px;
+      background: var(--bg-card);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-md);
+      color: var(--text-primary);
+      font-size: 15px;
+    }
+
+    .situations-dot {
+      flex-shrink: 0;
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--gold);
+      margin-top: 8px;
+    }
+
+    /* Results */
     .results-grid {
       display: grid;
-      grid-template-columns: repeat(3, minmax(0, 1fr));
+      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
       gap: 20px;
     }
 
     .result-card {
       background: var(--bg-card);
-      border: 1px solid var(--border);
-      border-radius: var(--radius);
-      padding: 26px;
-      transition: border-color var(--transition), background var(--transition);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-md);
+      padding: 28px;
+      transition: border-color var(--transition);
     }
 
     .result-card:hover {
-      background: var(--bg-card-hover);
-      border-color: var(--border-strong);
+      border-color: var(--border-gold);
     }
 
-    .icon-box {
+    .result-icon {
       width: 42px;
       height: 42px;
-      border-radius: 12px;
-      background: rgba(212, 175, 110, 0.12);
-      border: 1px solid var(--border-strong);
+      border-radius: 10px;
+      background: rgba(201, 169, 110, 0.12);
+      border: 1px solid var(--border-gold);
+      color: var(--gold-light);
       display: flex;
       align-items: center;
       justify-content: center;
-      color: var(--gold-light);
-      margin-bottom: 16px;
+      margin-bottom: 18px;
     }
 
     .result-card h3 {
-      font-size: 18px;
-      margin-bottom: 8px;
+      font-size: 19px;
+      font-weight: 700;
+      margin-bottom: 10px;
+      color: var(--text-primary);
     }
 
     .result-card p {
       font-size: 15px;
-      color: var(--text-muted);
+      color: var(--text-secondary);
     }
 
-    .program-grid {
+    /* Program */
+    .program-list {
       display: grid;
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-      gap: 22px;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 20px;
     }
 
     .program-card {
       background: var(--bg-card);
-      border: 1px solid var(--border);
-      border-radius: var(--radius);
-      padding: 30px;
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-lg);
+      padding: 32px;
       display: flex;
       flex-direction: column;
       justify-content: space-between;
       gap: 20px;
     }
 
+    .program-step {
+      font-family: 'Manrope', sans-serif;
+      font-size: 13px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--gold);
+      margin-bottom: 10px;
+    }
+
     .program-card h3 {
       font-size: 21px;
-      margin: 6px 0 12px;
+      font-weight: 700;
+      margin-bottom: 12px;
+      color: var(--text-primary);
     }
 
     .program-desc {
-      color: var(--text-muted);
       font-size: 15px;
+      color: var(--text-secondary);
     }
 
     .program-task {
       padding-top: 16px;
-      border-top: 1px solid rgba(255, 255, 255, 0.07);
-    }
-
-    .program-task-label {
-      font-size: 12px;
-      text-transform: uppercase;
-      letter-spacing: 0.1em;
-      color: var(--gold);
-      font-weight: 600;
-      margin-bottom: 4px;
-    }
-
-    .program-task p {
+      border-top: 1px solid var(--border-subtle);
       font-size: 14px;
-      color: var(--text);
+      color: var(--text-primary);
     }
 
+    .program-task strong {
+      color: var(--gold-light);
+      font-weight: 600;
+    }
+
+    /* Speaker */
     .speaker-grid {
       display: grid;
       grid-template-columns: 0.85fr 1.15fr;
-      gap: 44px;
+      gap: 48px;
       align-items: center;
     }
 
     .speaker-photo {
-      border-radius: 22px;
+      border-radius: var(--radius-lg);
       overflow: hidden;
-      border: 1px solid var(--border-strong);
+      border: 1px solid var(--border-gold);
       background: var(--bg-card);
     }
 
@@ -519,130 +522,78 @@
       object-position: center top;
     }
 
-    .tags {
+    .speaker-roles {
       display: flex;
       flex-wrap: wrap;
       gap: 10px;
-      margin: 14px 0 22px;
-    }
-
-    .tag {
-      padding: 6px 14px;
-      border-radius: 999px;
-      background: rgba(212, 175, 110, 0.1);
-      border: 1px solid var(--border);
-      color: var(--gold-light);
-      font-size: 13px;
-      font-weight: 500;
-    }
-
-    .speaker-bio {
-      font-size: 17px;
-      color: var(--text-muted);
       margin-bottom: 24px;
     }
 
-    .speaker-list {
-      list-style: none;
+    .role-pill {
+      padding: 6px 14px;
+      border-radius: 999px;
+      background: rgba(201, 169, 110, 0.1);
+      border: 1px solid var(--border-gold);
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--gold-light);
+    }
+
+    .speaker-text {
       display: flex;
       flex-direction: column;
-      gap: 12px;
-    }
-
-    .speaker-list li {
-      position: relative;
-      padding-left: 22px;
-      font-size: 15px;
-      color: var(--text);
-    }
-
-    .speaker-list li::before {
-      content: "•";
-      position: absolute;
-      left: 0;
-      color: var(--gold);
-      font-size: 18px;
-      line-height: 1.2;
+      gap: 16px;
+      font-size: 16px;
+      color: var(--text-secondary);
     }
 
     /* Reviews */
-    .reviews-stack {
-      display: flex;
-      flex-direction: column;
+    .reviews-grid {
+      display: grid;
+      grid-template-columns: 0.9fr 1.1fr;
       gap: 24px;
+      align-items: stretch;
     }
 
     .review-card {
       background: var(--bg-card);
-      border: 1px solid var(--border-strong);
-      border-radius: 24px;
-      padding: 36px;
-      display: grid;
-      grid-template-columns: 260px 1fr;
-      gap: 36px;
-      align-items: center;
-    }
-
-    .review-text-card {
-      background: var(--bg-card);
-      border: 1px solid var(--border);
-      border-radius: 24px;
-      padding: 36px;
-      transition: border-color var(--transition);
-    }
-
-    .review-text-card:hover {
-      border-color: var(--border-strong);
-    }
-
-    .review-header {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 16px;
-      margin-bottom: 20px;
-      flex-wrap: wrap;
-    }
-
-    .review-person {
-      display: flex;
-      align-items: center;
-      gap: 14px;
-    }
-
-    .review-avatar {
-      width: 46px;
-      height: 46px;
-      border-radius: 50%;
-      background: rgba(212, 175, 110, 0.14);
-      border: 1px solid var(--border-strong);
-      color: var(--gold-light);
-      font-family: 'Manrope', sans-serif;
-      font-weight: 700;
-      font-size: 17px;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      flex-shrink: 0;
-    }
-
-    .review-badge {
-      padding: 6px 12px;
-      border-radius: 999px;
-      background: rgba(212, 175, 110, 0.08);
-      border: 1px solid var(--border);
-      color: var(--gold-light);
-      font-size: 12px;
-      font-weight: 500;
-    }
-
-    .review-body {
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-lg);
+      padding: 32px;
       display: flex;
       flex-direction: column;
-      gap: 12px;
-      font-size: 16px;
+      justify-content: space-between;
+      gap: 24px;
+    }
+
+    .video-review-wrap {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      gap: 20px;
+    }
+
+    .video-circle {
+      width: 220px;
+      height: 220px;
+      border-radius: 50%;
+      overflow: hidden;
+      border: 2px solid var(--gold);
+      background: #000;
+      box-shadow: 0 16px 40px rgba(0, 0, 0, 0.5);
+    }
+
+    .video-circle video {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .review-quote {
+      font-size: 15px;
+      color: var(--text-primary);
       line-height: 1.65;
-      color: var(--text);
     }
 
     .review-highlight {
@@ -650,61 +601,47 @@
       font-weight: 500;
     }
 
-    .video-circle-wrap {
-      width: 240px;
-      height: 240px;
-      margin: 0 auto;
+    .review-author {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      padding-top: 18px;
+      border-top: 1px solid var(--border-subtle);
+    }
+
+    .author-avatar {
+      width: 44px;
+      height: 44px;
       border-radius: 50%;
-      overflow: hidden;
-      border: 2px solid var(--gold);
-      background: #09090b;
-      position: relative;
-      box-shadow: 0 16px 40px rgba(0, 0, 0, 0.5);
-    }
-
-    .video-circle-wrap video {
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-    }
-
-    .video-fallback {
-      display: none;
-      padding: 20px;
-      text-align: center;
-      font-size: 12px;
-      color: var(--text-muted);
-      height: 100%;
+      background: rgba(201, 169, 110, 0.14);
+      border: 1px solid var(--border-gold);
+      color: var(--gold-light);
+      font-family: 'Manrope', sans-serif;
+      font-weight: 700;
+      font-size: 15px;
+      display: flex;
       align-items: center;
       justify-content: center;
-      flex-direction: column;
-      gap: 6px;
+      flex-shrink: 0;
     }
 
-    .review-quote {
+    .author-name {
       font-family: 'Manrope', sans-serif;
-      font-size: clamp(18px, 2.1vw, 22px);
-      line-height: 1.45;
-      color: var(--text);
-      margin-bottom: 18px;
+      font-weight: 700;
+      font-size: 15px;
+      color: var(--text-primary);
     }
 
-    .review-author {
-      font-weight: 600;
-      color: var(--gold-light);
-      font-size: 16px;
+    .author-meta {
+      font-size: 13px;
+      color: var(--text-muted);
     }
 
-    .review-meta {
-      font-size: 14px;
-      color: var(--text-soft);
-      margin-top: 2px;
-    }
-
-    .pricing-box {
-      background: linear-gradient(145deg, #1b1a18 0%, #141418 100%);
-      border: 1px solid var(--border-strong);
-      border-radius: 26px;
+    /* Pricing */
+    .pricing-card {
+      background: linear-gradient(145deg, #17171c 0%, #111114 100%);
+      border: 1px solid var(--border-gold);
+      border-radius: var(--radius-lg);
       padding: 44px;
       display: grid;
       grid-template-columns: 1.15fr 0.85fr;
@@ -712,34 +649,20 @@
       align-items: center;
     }
 
-    .price-tag {
-      font-family: 'Manrope', sans-serif;
-      font-size: clamp(42px, 5vw, 58px);
-      font-weight: 700;
-      color: var(--gold-light);
-      line-height: 1.05;
-      margin: 10px 0 8px;
-    }
-
-    .price-sub {
-      color: var(--text-muted);
-      font-size: 16px;
-      margin-bottom: 24px;
-    }
-
-    .include-list {
+    .pricing-list {
       list-style: none;
       display: flex;
       flex-direction: column;
-      gap: 12px;
+      gap: 14px;
+      margin-top: 24px;
     }
 
-    .include-list li {
+    .pricing-list li {
       display: flex;
       align-items: flex-start;
       gap: 12px;
       font-size: 15px;
-      color: var(--text);
+      color: var(--text-primary);
     }
 
     .check-icon {
@@ -748,87 +671,69 @@
       flex-shrink: 0;
     }
 
-    .steps-card {
-      background: rgba(12, 12, 14, 0.72);
-      border: 1px solid var(--border);
-      border-radius: 20px;
-      padding: 28px;
+    .pricing-action-box {
+      background: var(--bg-primary);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-md);
+      padding: 32px;
+      text-align: center;
     }
 
-    .steps-card h3 {
-      font-size: 20px;
-      margin-bottom: 8px;
-    }
-
-    .steps-card > p {
-      font-size: 14px;
-      color: var(--text-muted);
-      margin-bottom: 20px;
-    }
-
-    .step-row {
-      display: flex;
-      gap: 12px;
-      align-items: flex-start;
-      margin-bottom: 14px;
-      font-size: 14px;
-    }
-
-    .step-num {
-      width: 24px;
-      height: 24px;
-      border-radius: 50%;
-      background: rgba(212, 175, 110, 0.16);
-      border: 1px solid var(--border-strong);
+    .price-tag {
+      font-family: 'Manrope', sans-serif;
+      font-size: 48px;
+      font-weight: 800;
       color: var(--gold-light);
-      font-size: 12px;
-      font-weight: 700;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      flex-shrink: 0;
-      margin-top: 1px;
+      line-height: 1.1;
+      margin: 10px 0 8px;
     }
 
-    .steps-card .btn-primary {
+    .price-caption {
+      font-size: 14px;
+      color: var(--text-secondary);
+      margin-bottom: 24px;
+    }
+
+    .pricing-action-box .btn {
       width: 100%;
-      margin-top: 12px;
     }
 
+    /* FAQ */
     .faq-list {
       display: flex;
       flex-direction: column;
-      gap: 14px;
+      gap: 12px;
       max-width: 860px;
     }
 
     .faq-item {
       background: var(--bg-card);
-      border: 1px solid var(--border);
-      border-radius: var(--radius-sm);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-md);
       overflow: hidden;
     }
 
-    .faq-q {
+    .faq-question {
       width: 100%;
-      text-align: left;
-      background: none;
+      background: transparent;
       border: none;
-      color: var(--text);
+      color: var(--text-primary);
       font-family: 'Manrope', sans-serif;
       font-size: 17px;
-      font-weight: 600;
-      padding: 20px 24px;
+      font-weight: 700;
+      text-align: left;
+      padding: 22px 24px;
       cursor: pointer;
       display: flex;
-      justify-content: space-between;
       align-items: center;
+      justify-content: space-between;
       gap: 16px;
     }
 
     .faq-icon {
       color: var(--gold);
-      font-size: 20px;
+      font-size: 22px;
+      font-weight: 400;
       transition: transform var(--transition);
     }
 
@@ -836,61 +741,70 @@
       transform: rotate(45deg);
     }
 
-    .faq-a {
-      max-height: 0;
-      overflow: hidden;
-      transition: max-height 0.3s ease;
-      padding: 0 24px;
-      color: var(--text-muted);
+    .faq-answer {
+      display: none;
+      padding: 0 24px 22px;
       font-size: 15px;
+      color: var(--text-secondary);
+      border-top: 1px solid var(--border-subtle);
+      padding-top: 16px;
     }
 
-    .faq-item.open .faq-a {
-      max-height: 260px;
-      padding-bottom: 20px;
+    .faq-item.open .faq-answer {
+      display: block;
     }
 
+    /* Final CTA */
     .final-cta {
       text-align: center;
-      padding: 96px 0;
-      background: radial-gradient(circle at 50% 50%, rgba(212, 175, 110, 0.1), transparent 60%);
+      background: radial-gradient(circle at 50% 50%, rgba(201, 169, 110, 0.1), transparent 65%);
     }
 
-    .final-cta h2 {
+    .final-cta .section-title {
+      margin: 0 auto 18px;
       max-width: 780px;
-      margin: 0 auto 28px;
-      font-size: clamp(28px, 3.8vw, 42px);
     }
 
+    .final-cta .section-subtitle {
+      margin: 0 auto 32px;
+    }
+
+    /* Footer */
     .footer {
-      border-top: 1px solid rgba(255, 255, 255, 0.06);
-      padding: 32px 0;
+      padding: 40px 0;
       font-size: 13px;
-      color: var(--text-soft);
+      color: var(--text-muted);
     }
 
     .footer-inner {
       display: flex;
-      justify-content: space-between;
-      align-items: center;
       flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
       gap: 16px;
     }
 
-    .footer-link {
-      color: var(--text-muted);
-      text-decoration: underline;
-      cursor: pointer;
-      background: none;
-      border: none;
-      font-size: 13px;
+    .footer-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
     }
 
+    .footer-links button {
+      background: none;
+      border: none;
+      color: var(--text-secondary);
+      font-size: 13px;
+      cursor: pointer;
+      text-decoration: underline;
+    }
+
+    /* Modal */
     .modal-backdrop {
       position: fixed;
       inset: 0;
       z-index: 100;
-      background: rgba(5, 5, 7, 0.82);
+      background: rgba(5, 5, 6, 0.84);
       backdrop-filter: blur(8px);
       display: none;
       align-items: center;
@@ -903,28 +817,28 @@
       display: flex;
     }
 
-    .modal {
-      position: relative;
+    .modal-window {
       width: 100%;
-      max-width: 480px;
-      background: #16161b;
-      border: 1px solid var(--border-strong);
-      border-radius: 22px;
+      max-width: 500px;
+      background: var(--bg-secondary);
+      border: 1px solid var(--border-gold);
+      border-radius: var(--radius-lg);
       padding: 32px;
+      position: relative;
       box-shadow: 0 28px 70px rgba(0, 0, 0, 0.7);
       margin: auto;
     }
 
     .modal-close {
       position: absolute;
-      top: 16px;
+      top: 18px;
       right: 18px;
       width: 36px;
       height: 36px;
       border-radius: 50%;
-      border: 1px solid rgba(255, 255, 255, 0.1);
-      background: rgba(255, 255, 255, 0.04);
-      color: var(--text-muted);
+      border: 1px solid var(--border-subtle);
+      background: var(--bg-card);
+      color: var(--text-secondary);
       font-size: 20px;
       cursor: pointer;
       display: flex;
@@ -932,42 +846,45 @@
       justify-content: center;
     }
 
-    .modal h3 {
+    .modal-title {
       font-size: 24px;
+      font-weight: 700;
       margin-bottom: 8px;
     }
 
     .modal-desc {
       font-size: 14px;
-      color: var(--text-muted);
-      margin-bottom: 22px;
+      color: var(--text-secondary);
+      margin-bottom: 24px;
     }
 
     .form-group {
       margin-bottom: 16px;
+      text-align: left;
     }
 
-    .form-group label {
+    .form-label {
       display: block;
       font-size: 13px;
-      color: var(--text-muted);
+      font-weight: 500;
+      color: var(--text-secondary);
       margin-bottom: 6px;
     }
 
-    .form-group input {
+    .form-input {
       width: 100%;
-      height: 48px;
-      padding: 0 14px;
-      border-radius: 12px;
-      border: 1px solid rgba(255, 255, 255, 0.14);
-      background: #0e0e12;
-      color: var(--text);
-      font-size: 15px;
+      min-height: 48px;
+      padding: 12px 14px;
+      border-radius: var(--radius-sm);
+      background: var(--bg-primary);
+      border: 1px solid var(--border-subtle);
+      color: var(--text-primary);
       font-family: inherit;
+      font-size: 15px;
       transition: border-color var(--transition);
     }
 
-    .form-group input:focus {
+    .form-input:focus {
       outline: none;
       border-color: var(--gold);
     }
@@ -978,7 +895,7 @@
       gap: 10px;
       margin: 18px 0 22px;
       font-size: 12px;
-      color: var(--text-muted);
+      color: var(--text-secondary);
     }
 
     .checkbox-group input {
@@ -994,46 +911,42 @@
       border: none;
       color: var(--gold-light);
       text-decoration: underline;
-      cursor: pointer;
       font-size: 12px;
+      cursor: pointer;
       padding: 0;
     }
 
     .form-status {
-      display: none;
+      margin-top: 14px;
       padding: 12px 14px;
-      border-radius: 12px;
+      border-radius: var(--radius-sm);
       font-size: 13px;
-      margin-bottom: 16px;
+      display: none;
     }
 
     .form-status.error {
       display: block;
-      background: rgba(229, 115, 115, 0.12);
-      border: 1px solid rgba(229, 115, 115, 0.4);
-      color: #f4a4a4;
+      background: rgba(224, 108, 108, 0.12);
+      border: 1px solid rgba(224, 108, 108, 0.4);
+      color: #f3a6a6;
     }
 
     .form-status.success {
       display: block;
-      background: rgba(111, 207, 151, 0.12);
-      border: 1px solid rgba(111, 207, 151, 0.4);
-      color: #a3e4be;
+      background: rgba(110, 196, 139, 0.12);
+      border: 1px solid rgba(110, 196, 139, 0.4);
+      color: #9fe0b5;
     }
 
-    .modal .btn-primary {
-      width: 100%;
-    }
-
-    .policy-text {
-      font-size: 14px;
-      color: var(--text-muted);
+    .privacy-body {
+      max-height: 60vh;
+      overflow-y: auto;
+      font-size: 13px;
+      color: var(--text-secondary);
       display: flex;
       flex-direction: column;
       gap: 12px;
-      max-height: 60vh;
-      overflow-y: auto;
-      padding-right: 4px;
+      padding-right: 6px;
     }
 
     @media (max-width: 960px) {
@@ -1042,642 +955,668 @@
       }
       .hero-grid,
       .speaker-grid,
-      .pricing-box {
+      .reviews-grid,
+      .pricing-card {
         grid-template-columns: 1fr;
       }
-      .audience-grid,
-      .results-grid {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-      }
-      .review-card {
+      .program-list {
         grid-template-columns: 1fr;
-        text-align: center;
       }
     }
 
-    @media (max-width: 640px) {
-      .hero {
-        padding: 40px 0 64px;
-      }
+    @media (max-width: 600px) {
       section {
         padding: 64px 0;
       }
-      .hero-facts,
-      .audience-grid,
-      .pain-list,
-      .results-grid,
-      .program-grid {
-        grid-template-columns: 1fr;
+      .hero {
+        padding: 40px 0 64px;
       }
-      .pricing-box,
-      .pain-box,
-      .review-card,
-      .review-text-card,
-      .modal {
+      .hero-meta-grid {
+        grid-template-columns: 1fr 1fr;
+      }
+      .situations-box,
+      .pricing-card,
+      .modal-window {
         padding: 24px 20px;
       }
-      .btn-primary {
+      .btn {
         width: 100%;
-        padding: 16px 24px;
       }
     }
   </style>
 </head>
 <body>
 
+  <!-- Header -->
   <header class="header">
     <div class="container header-inner">
-      <a href="#" class="brand">
+      <a href="#top" class="brand">
         <span class="brand-name">Алексей Мазур</span>
-        <span class="brand-sub">Офлайн-мастер-класс · 25 декабря</span>
+        <span class="brand-tag">Офлайн-мастер-класс · 9 января</span>
       </a>
       <nav class="nav">
         <a href="#audience">Для кого</a>
         <a href="#results">Результаты</a>
         <a href="#program">Программа</a>
-        <a href="#speaker">Ведущий</a>
-        <a href="#review">Отзывы</a>
+        <a href="#speaker">О ведущем</a>
+        <a href="#reviews">Отзывы</a>
         <a href="#faq">Вопросы</a>
       </nav>
-      <button type="button" class="btn-header open-reg-modal">Участие — 990 ₽</button>
+      <button type="button" class="btn btn-outline" data-open-modal>Участие — 990 ₽</button>
     </div>
   </header>
 
-  <main>
-    <section class="hero" style="border-top: none;">
-      <div class="container hero-grid">
-        <div>
-          <div class="pill">
-            <span class="pill-dot"></span>
-            <span>Практический офлайн-мастер-класс · 25 декабря в 14:00</span>
-          </div>
-          <h1>Клиенты говорят <span>«Я подумаю»</span> — и исчезают?</h1>
-          <p class="hero-subtitle">
-            Разберись, почему клиенты не принимают решение, научись уверенно проводить встречи и доводить переговоры до оплаты.
-          </p>
-
-          <div class="hero-facts">
-            <div class="fact-item">
-              <div class="fact-label">Дата и время</div>
-              <div class="fact-value gold">25 декабря в 14:00</div>
-            </div>
-            <div class="fact-item">
-              <div class="fact-label">Формат и ведущий</div>
-              <div class="fact-value">Офлайн · Алексей Мазур</div>
-            </div>
-            <div class="fact-item">
-              <div class="fact-label">Стоимость участия</div>
-              <div class="fact-value gold">990 ₽</div>
-            </div>
-            <div class="fact-item">
-              <div class="fact-label">Длительность и группа</div>
-              <div class="fact-value">2,5–3 часа · до 12 участников</div>
-            </div>
-          </div>
-
-          <div class="hero-cta-wrap">
-            <button type="button" class="btn-primary open-reg-modal">Зарегистрироваться за 990 ₽</button>
-            <span class="hero-note">После заполнения короткой анкеты откроется страница оплаты.</span>
-          </div>
-        </div>
-
-        <div class="hero-media">
-          <img src="alexey-hero.png" alt="Алексей Мазур — ведущий практического офлайн-мастер-класса" />
-          <div class="hero-media-caption">
-            <strong>Алексей Мазур</strong>
-            <span>Предприниматель, эксперт по продажам и психолог</span>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section id="audience">
-      <div class="container">
-        <div class="section-kicker">Аудитория</div>
-        <h2 class="section-title">Для кого этот мастер-класс</h2>
-        <p class="section-lead">
-          Практика создана для тех, кто продаёт свои услуги или экспертизу через личное общение, консультации и диагностические встречи.
+  <!-- 1. Hero -->
+  <section id="top" class="hero">
+    <div class="container hero-grid">
+      <div>
+        <div class="hero-badge">Практический офлайн-мастер-класс · 9 января в 14:00</div>
+        <h1 class="hero-title">Клиенты говорят «Я&nbsp;подумаю» — и&nbsp;исчезают?</h1>
+        <p class="hero-subtitle">
+          Разберись, почему клиенты не принимают решение, научись уверенно проводить встречи и доводить переговоры до оплаты.
         </p>
 
-        <div class="audience-grid">
-          <div class="audience-card">
-            <span class="num-badge">01</span>
-            <h3>Предприниматели</h3>
+        <div class="hero-meta-grid">
+          <div class="meta-item">
+            <span class="meta-label">Дата и время</span>
+            <span class="meta-value">9 января · 14:00</span>
           </div>
-          <div class="audience-card">
-            <span class="num-badge">02</span>
-            <h3>Эксперты и консультанты</h3>
+          <div class="meta-item">
+            <span class="meta-label">Формат</span>
+            <span class="meta-value">Офлайн-встреча</span>
           </div>
-          <div class="audience-card">
-            <span class="num-badge">03</span>
-            <h3>Психологи, коучи, бизнес-тренеры</h3>
+          <div class="meta-item">
+            <span class="meta-label">Ведущий</span>
+            <span class="meta-value">Алексей Мазур</span>
           </div>
-          <div class="audience-card">
-            <span class="num-badge">04</span>
-            <h3>Юристы, бухгалтеры, финансовые советники</h3>
+          <div class="meta-item">
+            <span class="meta-label">Стоимость</span>
+            <span class="meta-value">990 ₽</span>
           </div>
-          <div class="audience-card">
-            <span class="num-badge">05</span>
-            <h3>Специалисты помогающих профессий</h3>
+          <div class="meta-item">
+            <span class="meta-label">Длительность</span>
+            <span class="meta-value">2,5–3 часа</span>
+          </div>
+          <div class="meta-item">
+            <span class="meta-label">Группа</span>
+            <span class="meta-value">До 12 участников</span>
           </div>
         </div>
 
-        <div class="pain-box">
-          <h3>Узнаёте эти ситуации в своей работе?</h3>
-          <ul class="pain-list">
-            <li>Клиенты говорят «Я подумаю» и перестают выходить на связь.</li>
-            <li>Человек интересуется услугой, задаёт вопросы, но не покупает.</li>
-            <li>Сложно уверенно называть стоимость своих услуг.</li>
-            <li>Возникает внутренний дискомфорт и неловкость при обсуждении оплаты.</li>
-            <li>Встречи проходят тепло и полезно для клиента, но продаж нет.</li>
-          </ul>
+        <div class="hero-actions">
+          <button type="button" class="btn btn-primary" data-open-modal>Зарегистрироваться за 990 ₽</button>
+          <span class="hero-note">Живая практика для предпринимателей, экспертов и специалистов</span>
         </div>
       </div>
-    </section>
 
-    <section id="results">
-      <div class="container">
-        <div class="section-kicker">Практический результат</div>
-        <h2 class="section-title">Что изменится после мастер-класса</h2>
-        <p class="section-lead">
-          Фокус на конкретных действиях в диалоге с клиентом — без давления и манипуляций.
-        </p>
-
-        <div class="results-grid">
-          <div class="result-card">
-            <div class="icon-box">01</div>
-            <h3>Понимание, на каком этапе теряется клиент</h3>
-            <p>Увидите точный момент в разговоре, где клиент уходит в сомнения вместо решения.</p>
-          </div>
-          <div class="result-card">
-            <div class="icon-box">02</div>
-            <h3>Навык работы с возражениями</h3>
-            <p>Поймёте, как спокойно разбирать сомнения клиента и «Я подумаю» прямо на встрече.</p>
-          </div>
-          <div class="result-card">
-            <div class="icon-box">03</div>
-            <h3>Уверенность при обсуждении стоимости</h3>
-            <p>Сможете спокойно озвучивать цену и условия работы без оправданий и снижения чека.</p>
-          </div>
-          <div class="result-card">
-            <div class="icon-box">04</div>
-            <h3>Понимание психологии принятия решения</h3>
-            <p>Разберётесь, что на самом деле помогает человеку решиться на покупку услуги.</p>
-          </div>
-          <div class="result-card">
-            <div class="icon-box">05</div>
-            <h3>Практические инструменты для встреч</h3>
-            <p>Получите понятную логику ведения переговоров от знакомства до предложения оплаты.</p>
-          </div>
-          <div class="result-card">
-            <div class="icon-box">06</div>
-            <h3>Применение знаний в своей работе</h3>
-            <p>Адаптируете разобранные шаги под свой продукт, нишу и формат общения с клиентами.</p>
-          </div>
+      <div class="hero-media">
+        <img src="alexey-hero.png" alt="Алексей Мазур на выступлении" loading="eager" />
+        <div class="hero-caption">
+          <div class="hero-caption-name">Алексей Мазур</div>
+          <div class="hero-caption-role">Предприниматель · Эксперт по продажам · Психолог</div>
         </div>
       </div>
-    </section>
+    </div>
+  </section>
 
-    <section id="program">
-      <div class="container">
-        <div class="section-kicker">Структура встречи · 25 декабря в 14:00 (2,5–3 часа)</div>
-        <h2 class="section-title">Программа мастер-класса</h2>
-        <p class="section-lead">
-          Последовательный разбор пути клиента от первого контакта до завершения сделки.
-        </p>
+  <!-- 2. Audience -->
+  <section id="audience">
+    <div class="container">
+      <span class="section-eyebrow">Аудитория практики</span>
+      <h2 class="section-title">Для кого этот мастер-класс</h2>
+      <p class="section-subtitle">
+        Встреча создана для тех, кто продаёт свои услуги или экспертизу через личное общение, консультации и переговоры.
+      </p>
 
-        <div class="program-grid">
-          <div class="program-card">
-            <div>
-              <span class="num-badge">01</span>
-              <h3>Почему клиенты говорят «Я подумаю» и не покупают</h3>
-              <p class="program-desc">
-                Разбор типичных ошибок на встречах и консультациях, из-за которых заинтересованный человек откладывает решение.
-              </p>
-            </div>
-            <div class="program-task">
-              <div class="program-task-label">Практическая задача</div>
-              <p>Найти слабые точки в вашей текущей модели общения с потенциальным клиентом.</p>
-            </div>
-          </div>
-
-          <div class="program-card">
-            <div>
-              <span class="num-badge">02</span>
-              <h3>Психология принятия решения о покупке</h3>
-              <p class="program-desc">
-                Как клиент оценивает ценность услуги, что вызывает у него доверие и какие внутренние барьеры мешают оплатить сразу.
-              </p>
-            </div>
-            <div class="program-task">
-              <div class="program-task-label">Практическая задача</div>
-              <p>Выстроить подачу услуги так, чтобы клиент видел понятный результат и необходимость решения.</p>
-            </div>
-          </div>
-
-          <div class="program-card">
-            <div>
-              <span class="num-badge">03</span>
-              <h3>Структура продающей встречи без давления</h3>
-              <p class="program-desc">
-                Этапы переговоров: установление контакта, выявление истинного запроса, презентация решения и переход к предложению.
-              </p>
-            </div>
-            <div class="program-task">
-              <div class="program-task-label">Практическая задача</div>
-              <p>Собрать чёткий алгоритм проведения консультации или деловой встречи.</p>
-            </div>
-          </div>
-
-          <div class="program-card">
-            <div>
-              <span class="num-badge">04</span>
-              <h3>Обсуждение стоимости и работа с сомнениями</h3>
-              <p class="program-desc">
-                Как спокойно называть цену, удерживать позицию эксперта и экологично отвечать на возражения клиента.
-              </p>
-            </div>
-            <div class="program-task">
-              <div class="program-task-label">Практическая задача</div>
-              <p>Убрать неловкость при озвучивании чека и научиться доводить диалог до договорённости об оплате.</p>
-            </div>
-          </div>
+      <div class="cards-grid-5">
+        <div class="audience-card">
+          <span class="card-num">01</span>
+          <h3>Предприниматели</h3>
+        </div>
+        <div class="audience-card">
+          <span class="card-num">02</span>
+          <h3>Эксперты и консультанты</h3>
+        </div>
+        <div class="audience-card">
+          <span class="card-num">03</span>
+          <h3>Психологи, коучи, бизнес-тренеры</h3>
+        </div>
+        <div class="audience-card">
+          <span class="card-num">04</span>
+          <h3>Юристы, бухгалтеры, финансовые советники</h3>
+        </div>
+        <div class="audience-card">
+          <span class="card-num">05</span>
+          <h3>Специалисты помогающих профессий</h3>
         </div>
       </div>
-    </section>
 
-    <section id="speaker">
-      <div class="container speaker-grid">
-        <div class="speaker-photo">
-          <img src="alexey-speaker.png" alt="Алексей Мазур — предприниматель, эксперт по продажам, психолог" loading="lazy" />
+      <div class="situations-box">
+        <h3 class="situations-title">Узнаёте эти ситуации в своей работе?</h3>
+        <ul class="situations-list">
+          <li><span class="situations-dot"></span><span>Клиенты говорят «Я подумаю» и исчезают.</span></li>
+          <li><span class="situations-dot"></span><span>Человек интересуется услугой, но не покупает.</span></li>
+          <li><span class="situations-dot"></span><span>Сложно называть стоимость своих услуг.</span></li>
+          <li><span class="situations-dot"></span><span>Возникает неловкость при обсуждении оплаты.</span></li>
+          <li><span class="situations-dot"></span><span>Встречи проходят хорошо, но продаж нет.</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. Results -->
+  <section id="results">
+    <div class="container">
+      <span class="section-eyebrow">Практическая польза</span>
+      <h2 class="section-title">Что изменится после мастер-класса</h2>
+      <p class="section-subtitle">
+        Вы разберёте реальную логику переговоров и получите понятные опоры для проведения встреч без давления.
+      </p>
+
+      <div class="results-grid">
+        <div class="result-card">
+          <div class="result-icon">01</div>
+          <h3>Понимание, на каком этапе теряется клиент</h3>
+          <p>Увидите конкретный момент в диалоге, после которого человек уходит в сомнения вместо решения.</p>
         </div>
-        <div>
-          <div class="section-kicker">Ведущий мастер-класса</div>
-          <h2 class="section-title">Алексей Мазур</h2>
-          <div class="tags">
-            <span class="tag">Предприниматель</span>
-            <span class="tag">Эксперт по продажам</span>
-            <span class="tag">Психолог</span>
-          </div>
-          <p class="speaker-bio">
-            Объединяет предпринимательский опыт, системный подход к переговорам и понимание психологии принятия решений. Помогает экспертам и владельцам бизнеса выстраивать продажи через уверенный, уважительный диалог с клиентом.
-          </p>
-          <ul class="speaker-list">
-            <li>Практический фокус на реальных ситуациях из встреч и консультаций участников.</li>
-            <li>Работа без шаблонных манипуляций — с опорой на контакт, ясность и ценность услуги.</li>
-            <li>Камерный офлайн-формат группы до 12 человек, чтобы разобрать вопросы каждого участника.</li>
-          </ul>
+        <div class="result-card">
+          <div class="result-icon">02</div>
+          <h3>Навык работы с возражениями</h3>
+          <p>Научитесь спокойно разбирать сомнения и ответ «Я подумаю» прямо во время разговора.</p>
+        </div>
+        <div class="result-card">
+          <div class="result-icon">03</div>
+          <h3>Уверенность при обсуждении стоимости</h3>
+          <p>Сможете открыто озвучивать цену своих услуг без внутреннего напряжения и оправданий.</p>
+        </div>
+        <div class="result-card">
+          <div class="result-icon">04</div>
+          <h3>Понимание психологии принятия решения о покупке</h3>
+          <p>Разберётесь, как человек оценивает ценность услуги и что помогает ему решиться на оплату.</p>
+        </div>
+        <div class="result-card">
+          <div class="result-icon">05</div>
+          <h3>Практические инструменты для проведения встреч</h3>
+          <p>Получите чёткую последовательность шагов от начала знакомства до предложения сотрудничества.</p>
+        </div>
+        <div class="result-card">
+          <div class="result-icon">06</div>
+          <h3>Возможность применить полученные знания в своей работе</h3>
+          <p>Адаптируете разобранные принципы под свой продукт, нишу и привычный стиль общения.</p>
         </div>
       </div>
-    </section>
+    </div>
+  </section>
 
-    <section id="review">
-      <div class="container">
-        <div class="section-kicker">Отзывы участников</div>
-        <h2 class="section-title">Впечатления после мастер-класса</h2>
-        <p class="section-lead">Реальные отклики участников после живых встреч по продажам с Алексеем Мазуром.</p>
+  <!-- 4. Program -->
+  <section id="program">
+    <div class="container">
+      <span class="section-eyebrow">Структура встречи</span>
+      <h2 class="section-title">Программа мастер-класса</h2>
+      <p class="section-subtitle">
+        2,5–3 часа последовательной работы в камерной группе до 12 участников.
+      </p>
 
-        <div class="reviews-stack">
-          <div class="review-card">
-            <div class="video-circle-wrap">
-              <video id="reviewVideo" controls playsinline preload="metadata" src="review-circle.mp4"></video>
-              <div id="videoFallback" class="video-fallback">
-                <strong>Видеоотзыв (review-circle.mp4)</strong>
-                <span>Загрузите файл review-circle.mp4 в корень репозитория рядом с index.html, чтобы включить плеер.</span>
-              </div>
-            </div>
-            <div>
-              <p class="review-quote">
-                «За 2,5 часа ты прямо разложил стратегии продаж — очень много умного и полезного. Я поняла, где были мои проблемки и как их решить. Всё доступным языком, без воды».
-              </p>
-              <div class="review-author">Ася и участница мастер-класса</div>
-              <div class="review-meta">Видеоотзыв после прохождения 2,5-часового мастер-класса</div>
-            </div>
-          </div>
-
-          <div class="review-text-card">
-            <div class="review-header">
-              <div class="review-person">
-                <div class="review-avatar">ES</div>
-                <div>
-                  <div class="review-author">Elena S</div>
-                  <div class="review-meta">Отзыв участницы в чате после встречи по продажам</div>
-                </div>
-              </div>
-              <span class="review-badge">Сообщение из Telegram-чата</span>
-            </div>
-            <div class="review-body">
-              <p>«Доброе утро. Вчера была на встрече по продажам. Сейчас не буду в чате всем долго рассказывать. Скажу одно: если вы не знаете того, о чём говорил Алексей, то просто перестаньте заниматься своим бизнесом — это будет мучение.</p>
-              <p><span class="review-highlight">Всего 1000 ₽ сходить проверить: я всё делаю правильно или нет.</span> За такие смешные деньги не прийти и не узнать базу, которая просто как обувь для предпринимателя (можно и босиком, но зачем).</p>
-              <p>Даже если ты прочитал 500 книг о продажах. Алексей делится опытом, а это бесценно. Хрен кто с вами им поделится ещё. Поэтому Алексею спасибо. Всем: вместо этих бестолковых нетворкингов, где ты на 3 круга слушаешь чужие презентации, идите и получите реально рабочий инструмент. Сори, что грубо, но тут никак больше».</p>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section id="pricing">
-      <div class="container">
-        <div class="pricing-box">
+      <div class="program-list">
+        <div class="program-card">
           <div>
-            <div class="section-kicker">Участие в офлайн-формате · 25 декабря в 14:00</div>
-            <h2>Стоимость участия</h2>
-            <div class="price-tag">990 ₽</div>
-            <p class="price-sub">Участие в практическом офлайн-мастер-классе Алексея Мазура</p>
-            <ul class="include-list">
-              <li><span class="check-icon">✓</span><span>Участие в живой офлайн-встрече 25 декабря в 14:00 (2,5–3 часа)</span></li>
-              <li><span class="check-icon">✓</span><span>Работа в мини-группе с ограничением до 12 участников</span></li>
-              <li><span class="check-icon">✓</span><span>Разбор структуры переговоров, психологии решения и работы с «Я подумаю»</span></li>
-              <li><span class="check-icon">✓</span><span>Ответы ведущего на вопросы участников по их рабочим ситуациям</span></li>
-            </ul>
+            <div class="program-step">Блок 01</div>
+            <h3>Почему клиенты говорят «Я подумаю» и не покупают</h3>
+            <p class="program-desc">
+              Разбор типичных ошибок на встречах и консультациях, из-за которых заинтересованный клиент откладывает решение.
+            </p>
           </div>
+          <div class="program-task">
+            <strong>Практическая задача:</strong> найти слабые точки в вашей текущей модели общения с клиентом.
+          </div>
+        </div>
 
-          <div class="steps-card">
-            <h3>Регистрация на мастер-класс</h3>
-            <p>Чтобы забронировать место в группе до 12 человек на 25 декабря в 14:00, заполните короткую анкету перед оплатой.</p>
-            <div class="step-row">
-              <div class="step-num">1</div>
-              <div>Нажмите «Зарегистрироваться и оплатить» и укажите контакты</div>
-            </div>
-            <div class="step-row">
-              <div class="step-num">2</div>
-              <div>Заявка автоматически передаётся организатору</div>
-            </div>
-            <div class="step-row">
-              <div class="step-num">3</div>
-              <div>Откроется официальная страница оплаты Robokassa (990 ₽)</div>
-            </div>
-            <button type="button" class="btn-primary open-reg-modal">Зарегистрироваться и оплатить</button>
+        <div class="program-card">
+          <div>
+            <div class="program-step">Блок 02</div>
+            <h3>Психология принятия решения о покупке</h3>
+            <p class="program-desc">
+              Как клиент оценивает ценность услуги, что формирует доверие и какие барьеры мешают принять решение сразу.
+            </p>
+          </div>
+          <div class="program-task">
+            <strong>Практическая задача:</strong> выстроить подачу услуги так, чтобы клиент видел понятную пользу и необходимость решения.
+          </div>
+        </div>
+
+        <div class="program-card">
+          <div>
+            <div class="program-step">Блок 03</div>
+            <h3>Структура продающей встречи без давления</h3>
+            <p class="program-desc">
+              Логика ведения диалога: установление контакта, прояснение запроса, презентация решения и переход к предложению.
+            </p>
+          </div>
+          <div class="program-task">
+            <strong>Практическая задача:</strong> собрать ясный алгоритм проведения консультации или деловой встречи.
+          </div>
+        </div>
+
+        <div class="program-card">
+          <div>
+            <div class="program-step">Блок 04</div>
+            <h3>Обсуждение стоимости и работа с сомнениями</h3>
+            <p class="program-desc">
+              Как уверенно называть цену, сохранять позицию эксперта и экологично отвечать на возражения.
+            </p>
+          </div>
+          <div class="program-task">
+            <strong>Практическая задача:</strong> убрать неловкость при разговоре об оплате и доводить встречу до договорённости.
           </div>
         </div>
       </div>
-    </section>
+    </div>
+  </section>
 
-    <section id="faq">
-      <div class="container">
-        <div class="section-kicker">Ответы на вопросы</div>
-        <h2 class="section-title">Частые вопросы</h2>
+  <!-- 5. Speaker -->
+  <section id="speaker">
+    <div class="container speaker-grid">
+      <div class="speaker-photo">
+        <img src="alexey-speaker.png" alt="Алексей Мазур" loading="lazy" />
+      </div>
+      <div>
+        <span class="section-eyebrow">Ведущий мастер-класса</span>
+        <h2 class="section-title">Алексей Мазур</h2>
+        <div class="speaker-roles">
+          <span class="role-pill">Предприниматель</span>
+          <span class="role-pill">Эксперт по продажам</span>
+          <span class="role-pill">Психолог</span>
+        </div>
+        <div class="speaker-text">
+          <p>
+            Алексей объединяет предпринимательскую практику, системный подход к переговорам и понимание психологии принятия решений.
+          </p>
+          <p>
+            Помогает предпринимателям, экспертам и специалистам выстраивать продажи через уверенный, уважительный диалог с клиентом — без давления, шаблонных манипуляций и внутреннего дискомфорта.
+          </p>
+          <p>
+            На живой встрече разбирает реальные ситуации участников и показывает, как менять ход переговоров так, чтобы клиенты приходили к осознанному решению об оплате.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
 
-        <div class="faq-list">
-          <div class="faq-item">
-            <button type="button" class="faq-q">
-              <span>Для кого подходит мастер-класс?</span>
-              <span class="faq-icon">+</span>
-            </button>
-            <div class="faq-a">
-              Мастер-класс подходит предпринимателям, экспертам, консультантам, психологам, коучам, бизнес-тренерам, юристам, бухгалтерам, финансовым советникам и специалистам помогающих профессий, которые проводят встречи с клиентами и хотят увереннее доводить их до оплаты.
+  <!-- 6. Reviews -->
+  <section id="reviews">
+    <div class="container">
+      <span class="section-eyebrow">Обратная связь</span>
+      <h2 class="section-title">Впечатления после мастер-класса</h2>
+      <p class="section-subtitle">
+        Отзывы участников о практической ценности разборов и подаче материала.
+      </p>
+
+      <div class="reviews-grid">
+        <div class="review-card">
+          <div class="video-review-wrap">
+            <div class="video-circle">
+              <video src="review-circle.mp4" controls playsinline preload="metadata"></video>
+            </div>
+            <p class="review-quote">
+              «Очень много пользы за 2,5 часа — разложил стратегии продаж доступным языком. Сразу стало понятно, где были ошибки и как их решить».
+            </p>
+          </div>
+          <div class="review-author">
+            <div class="author-avatar">АС</div>
+            <div>
+              <div class="author-name">Ася и участница встречи</div>
+              <div class="author-meta">Видеоотзыв после мастер-класса</div>
             </div>
           </div>
+        </div>
 
-          <div class="faq-item">
-            <button type="button" class="faq-q">
-              <span>Нужен ли опыт в продажах?</span>
-              <span class="faq-icon">+</span>
-            </button>
-            <div class="faq-a">
-              Специальный опыт в продажах не требуется. Материал подаётся понятным языком и подходит как тем, кто только начинает предлагать свои услуги, так и практикующим специалистам.
-            </div>
-          </div>
-
-          <div class="faq-item">
-            <button type="button" class="faq-q">
-              <span>Как проходит офлайн-встреча?</span>
-              <span class="faq-icon">+</span>
-            </button>
-            <div class="faq-a">
-              Встреча проходит в живом офлайн-формате 25 декабря в 14:00 в небольшой группе до 12 участников. Это позволяет не только разобрать теорию, но и задать свои вопросы ведущему.
-            </div>
-          </div>
-
-          <div class="faq-item">
-            <button type="button" class="faq-q">
-              <span>Сколько длится мастер-класс?</span>
-              <span class="faq-icon">+</span>
-            </button>
-            <div class="faq-a">
-              Продолжительность офлайн-мастер-класса 25 декабря в 14:00 составляет 2,5–3 часа.
-            </div>
-          </div>
-
-          <div class="faq-item">
-            <button type="button" class="faq-q">
-              <span>Как оплатить участие?</span>
-              <span class="faq-icon">+</span>
-            </button>
-            <div class="faq-a">
-              Нажмите любую кнопку регистрации на сайте, заполните анкету (имя и фамилия, Telegram, телефон, email) и подтвердите отправку — после этого откроется форма оплаты Robokassa на сумму 990 ₽.
-            </div>
-          </div>
-
-          <div class="faq-item">
-            <button type="button" class="faq-q">
-              <span>Как получить информацию после регистрации?</span>
-              <span class="faq-icon">+</span>
-            </button>
-            <div class="faq-a">
-              После заполнения анкеты и оплаты организатор свяжется с вами по указанным контактам в Telegram, телефону или электронной почте и направит всю информацию и адрес проведения встречи 25 декабря.
+        <div class="review-card">
+          <p class="review-quote">
+            «Доброе утро. Вчера была на встрече по продажам. Сейчас не буду в чате всем долго рассказывать. Скажу одно: если вы не знаете того, о чём говорил Алексей, то просто перестаньте заниматься своим бизнесом — это будет мучение.
+            <br /><br />
+            <span class="review-highlight">Всего 1000 ₽ сходить проверить: я всё делаю правильно или нет.</span> За такие деньги прийти и узнать базу, которая просто как обувь для предпринимателя (можно и босиком, но зачем). Даже если ты прочитал 500 книг о продажах, Алексей делится опытом, а это бесценно. Вместо бестолковых нетворкингов, где ты на 3 круга слушаешь чужие презентации, идите и получите реально рабочий инструмент».
+          </p>
+          <div class="review-author">
+            <div class="author-avatar">ES</div>
+            <div>
+              <div class="author-name">Elena S</div>
+              <div class="author-meta">Отзыв участницы в чате после встречи по продажам</div>
             </div>
           </div>
         </div>
       </div>
-    </section>
+    </div>
+  </section>
 
-    <section class="final-cta">
-      <div class="container">
-        <div class="section-kicker">Офлайн-мастер-класс Алексея Мазура · 25 декабря в 14:00</div>
-        <h2>Перестань терять клиентов на этапе «Я подумаю». Научись выстраивать контакт и уверенно продавать.</h2>
-        <button type="button" class="btn-primary open-reg-modal">Принять участие за 990 ₽</button>
+  <!-- 7. Pricing -->
+  <section id="pricing">
+    <div class="container">
+      <div class="pricing-card">
+        <div>
+          <span class="section-eyebrow">Регистрация и оплата</span>
+          <h2 class="section-title" style="margin-bottom: 12px;">Участие в офлайн-мастер-классе</h2>
+          <p style="color: var(--text-secondary); font-size: 16px;">
+            Живая практическая работа в небольшой группе. Запись закрывается при наборе 12 человек.
+          </p>
+          <ul class="pricing-list">
+            <li><span class="check-icon">✓</span><span>Очное участие в мастер-классе Алексея Мазура 9 января в 14:00</span></li>
+            <li><span class="check-icon">✓</span><span>Продолжительность практики — 2,5–3 часа</span></li>
+            <li><span class="check-icon">✓</span><span>Камерный формат группы — до 12 участников</span></li>
+            <li><span class="check-icon">✓</span><span>Разбор ключевых этапов переговоров, стоимости и возражений</span></li>
+          </ul>
+        </div>
+
+        <div class="pricing-action-box">
+          <span class="meta-label">Стоимость участия</span>
+          <div class="price-tag">990 ₽</div>
+          <p class="price-caption">9 января · 14:00 · Офлайн-формат</p>
+          <button type="button" class="btn btn-primary" data-open-modal>Зарегистрироваться и оплатить</button>
+        </div>
       </div>
-    </section>
-  </main>
+    </div>
+  </section>
 
+  <!-- 8. FAQ -->
+  <section id="faq">
+    <div class="container">
+      <span class="section-eyebrow">Частые вопросы</span>
+      <h2 class="section-title">Ответы перед регистрацией</h2>
+
+      <div class="faq-list">
+        <div class="faq-item open">
+          <button type="button" class="faq-question">
+            <span>Для кого подходит мастер-класс?</span>
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            Мастер-класс подходит предпринимателям, экспертам, консультантам, психологам, коучам, бизнес-тренерам, юристам, бухгалтерам, финансовым советникам и специалистам помогающих профессий, которые проводят встречи с клиентами и хотят увереннее доводить их до оплаты.
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button type="button" class="faq-question">
+            <span>Нужен ли опыт в продажах?</span>
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            Специальный опыт в продажах не требуется. Материал подаётся понятным языком и подходит как тем, кто только начинает предлагать свои услуги, так и практикующим специалистам.
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button type="button" class="faq-question">
+            <span>Как проходит офлайн-встреча?</span>
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            Встреча проходит в живом офлайн-формате 9 января в 14:00 в небольшой группе до 12 участников. Это позволяет не только разобрать систему переговоров, но и задать свои вопросы ведущему.
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button type="button" class="faq-question">
+            <span>Сколько длится мастер-класс?</span>
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            Продолжительность мастер-класса составляет 2,5–3 часа.
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button type="button" class="faq-question">
+            <span>Как оплатить участие?</span>
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            Нажмите на кнопку регистрации, заполните короткую анкету (фамилия и имя, Telegram, номер телефона, электронная почта), после чего система автоматически перенаправит вас на защищённую страницу оплаты Robokassa (990 ₽).
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button type="button" class="faq-question">
+            <span>Как получить информацию после регистрации?</span>
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            После заполнения анкеты и оплаты организатор свяжется с вами по указанным контактам (Telegram, телефон или электронная почта) и отправит точный адрес проведения и всю информацию по встрече 9 января.
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 9. Final CTA -->
+  <section class="final-cta">
+    <div class="container">
+      <span class="section-eyebrow">9 января в 14:00 · До 12 мест</span>
+      <h2 class="section-title">Перестань терять клиентов на этапе «Я&nbsp;подумаю». Научись выстраивать контакт и уверенно продавать.</h2>
+      <p class="section-subtitle">
+        Забронируйте место в группе, чтобы разобрать логику переговоров и уверенно доводить встречи до оплаты.
+      </p>
+      <button type="button" class="btn btn-primary" data-open-modal>Принять участие за 990 ₽</button>
+    </div>
+  </section>
+
+  <!-- Footer -->
   <footer class="footer">
     <div class="container footer-inner">
-      <div>© Алексей Мазур. Практический офлайн-мастер-класс · 25 декабря в 14:00.</div>
-      <button type="button" class="footer-link" id="openPolicyModal">Политика конфиденциальности и обработка ПДн</button>
+      <div>© Алексей Мазур. Практический офлайн-мастер-класс · 9 января</div>
+      <div class="footer-links">
+        <button type="button" data-open-privacy>Политика конфиденциальности</button>
+        <button type="button" data-open-privacy>Согласие на обработку персональных данных</button>
+      </div>
     </div>
   </footer>
 
-  <div class="modal-backdrop" id="regModal" aria-hidden="true">
-    <div class="modal" role="dialog" aria-modal="true" aria-labelledby="regModalTitle">
-      <button type="button" class="modal-close" data-close="regModal" aria-label="Закрыть">&times;</button>
-      <h3 id="regModalTitle">Анкета участника</h3>
-      <p class="modal-desc">Офлайн-мастер-класс 25 декабря в 14:00. Заполните данные для связи с организатором, после чего откроется оплата 990 ₽.</p>
+  <!-- Registration Modal -->
+  <div id="regModal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-window">
+      <button type="button" class="modal-close" data-close-modal aria-label="Закрыть">&times;</button>
+      <h3 id="modalTitle" class="modal-title">Регистрация на мастер-класс</h3>
+      <p class="modal-desc">
+        9 января в 14:00 · Офлайн-формат · Стоимость участия — 990 ₽.<br />
+        Заполните анкету перед переходом к оплате.
+      </p>
 
       <form id="regForm" novalidate>
         <div class="form-group">
-          <label for="fullName">Фамилия и имя *</label>
-          <input type="text" id="fullName" name="fullName" placeholder="Иван Иванов" required />
-        </div>
-        <div class="form-group">
-          <label for="telegram">Telegram *</label>
-          <input type="text" id="telegram" name="telegram" placeholder="@username" required />
-        </div>
-        <div class="form-group">
-          <label for="phone">Номер телефона *</label>
-          <input type="tel" id="phone" name="phone" placeholder="+7 (999) 123-45-67" required />
-        </div>
-        <div class="form-group">
-          <label for="email">Электронная почта *</label>
-          <input type="email" id="email" name="email" placeholder="name@example.ru" required />
+          <label class="form-label" for="fullName">Фамилия и имя *</label>
+          <input class="form-input" type="text" id="fullName" name="fullName" placeholder="Иванова Анна" required />
         </div>
 
-        <div class="checkbox-group">
-          <input type="checkbox" id="consent" name="consent" required />
-          <label for="consent">
-            Я соглашаюсь на обработку персональных данных в соответствии с
-            <button type="button" id="openPolicyFromForm">Политикой конфиденциальности</button>.
-          </label>
+        <div class="form-group">
+          <label class="form-label" for="telegram">Telegram *</label>
+          <input class="form-input" type="text" id="telegram" name="telegram" placeholder="@username или ссылка" required />
         </div>
 
-        <div class="form-status" id="formStatus"></div>
+        <div class="form-group">
+          <label class="form-label" for="phone">Номер телефона *</label>
+          <input class="form-input" type="tel" id="phone" name="phone" placeholder="+7 (999) 000-00-00" required />
+        </div>
 
-        <button type="submit" class="btn-primary" id="submitBtn">Перейти к оплате 990 ₽</button>
+        <div class="form-group">
+          <label class="form-label" for="email">Электронная почта *</label>
+          <input class="form-input" type="email" id="email" name="email" placeholder="name@example.ru" required />
+        </div>
+
+        <label class="checkbox-group">
+          <input type="checkbox" id="consent" required />
+          <span>
+            Я соглашаюсь с <button type="button" data-open-privacy>политикой конфиденциальности</button> и даю согласие на обработку персональных данных.
+          </span>
+        </label>
+
+        <button type="submit" id="submitBtn" class="btn btn-primary" style="width: 100%;">
+          Перейти к оплате 990 ₽
+        </button>
+
+        <div id="formStatus" class="form-status" role="status"></div>
       </form>
     </div>
   </div>
 
-  <div class="modal-backdrop" id="policyModal" aria-hidden="true">
-    <div class="modal" role="dialog" aria-modal="true" aria-labelledby="policyModalTitle">
-      <button type="button" class="modal-close" data-close="policyModal" aria-label="Закрыть">&times;</button>
-      <h3 id="policyModalTitle">Политика конфиденциальности</h3>
-      <p class="modal-desc">Согласие на обработку персональных данных</p>
-      <div class="policy-text">
+  <!-- Privacy Modal -->
+  <div id="privacyModal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="privacyTitle">
+    <div class="modal-window" style="max-width: 620px;">
+      <button type="button" class="modal-close" data-close-privacy aria-label="Закрыть">&times;</button>
+      <h3 id="privacyTitle" class="modal-title">Политика конфиденциальности и обработка данных</h3>
+      <div class="privacy-body">
         <p>
-          Оставляя заявку на участие в офлайн-мастер-классе Алексея Мазура (25 декабря в 14:00), пользователь предоставляет следующие персональные данные: фамилию и имя, аккаунт Telegram, номер телефона и адрес электронной почты.
+          1. Настоящая Политика определяет порядок обработки и защиты персональных данных участников практического офлайн-мастер-класса Алексея Мазура (9 января в 14:00).
         </p>
         <p>
-          Данные используются исключительно для регистрации участника, связи по организационным вопросам проведения офлайн-мастер-класса и направления информации о месте проведения встречи.
+          2. Заполняя регистрационную анкету на сайте, пользователь предоставляет следующие данные: фамилию и имя, аккаунт Telegram, номер телефона и адрес электронной почты.
         </p>
         <p>
-          Персональные данные не передаются третьим лицам, за исключением случаев, предусмотренных законодательством РФ. Пользователь вправе отозвать согласие, направив уведомление организатору.
+          3. Персональные данные используются исключительно для регистрации участника в группе (до 12 человек), передачи сведений об оплате, направления адреса проведения и организационной информации о мастер-классе.
+        </p>
+        <p>
+          4. Данные не передаются третьим лицам, за исключением случаев, необходимых для проведения платежа через сервис Robokassa и исполнения законодательства РФ.
+        </p>
+        <p>
+          5. Пользователь вправе отозвать согласие на обработку персональных данных, обратившись к организатору по контактам, указанным при подтверждении регистрации.
         </p>
       </div>
     </div>
   </div>
 
   <script>
-    const WEBHOOK_URL = "";
-    const ROBOKASSA_URL = "https://auth.robokassa.ru/merchant/Invoice/Gthwg6JxQ024Bkfd5rc4BA";
+    (function () {
+      const ROBOKASSA_URL = 'https://auth.robokassa.ru/merchant/Invoice/Gthwg6JxQ024Bkfd5rc4BA';
+      // Укажите URL веб-приложения Google Apps Script или Make/Telegram-вебхука для сохранения заявок:
+      const WEBHOOK_URL = '';
 
-    const regModal = document.getElementById("regModal");
-    const policyModal = document.getElementById("policyModal");
+      const regModal = document.getElementById('regModal');
+      const privacyModal = document.getElementById('privacyModal');
+      const regForm = document.getElementById('regForm');
+      const submitBtn = document.getElementById('submitBtn');
+      const formStatus = document.getElementById('formStatus');
+      let isSubmitting = false;
 
-    function openModal(modal) {
-      modal.classList.add("active");
-      modal.setAttribute("aria-hidden", "false");
-    }
-
-    function closeModal(modal) {
-      modal.classList.remove("active");
-      modal.setAttribute("aria-hidden", "true");
-    }
-
-    document.querySelectorAll(".open-reg-modal").forEach((btn) => {
-      btn.addEventListener("click", () => openModal(regModal));
-    });
-
-    document.getElementById("openPolicyModal").addEventListener("click", () => openModal(policyModal));
-    document.getElementById("openPolicyFromForm").addEventListener("click", () => openModal(policyModal));
-
-    document.querySelectorAll("[data-close]").forEach((btn) => {
-      btn.addEventListener("click", () => {
-        const target = document.getElementById(btn.getAttribute("data-close"));
-        if (target) closeModal(target);
+      document.querySelectorAll('[data-open-modal]').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          regModal.classList.add('active');
+          document.body.style.overflow = 'hidden';
+        });
       });
-    });
 
-    [regModal, policyModal].forEach((backdrop) => {
-      backdrop.addEventListener("click", (e) => {
-        if (e.target === backdrop) closeModal(backdrop);
+      document.querySelectorAll('[data-close-modal]').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          regModal.classList.remove('active');
+          document.body.style.overflow = '';
+        });
       });
-    });
 
-    document.querySelectorAll(".faq-q").forEach((btn) => {
-      btn.addEventListener("click", () => {
-        const item = btn.parentElement;
-        item.classList.toggle("open");
+      document.querySelectorAll('[data-open-privacy]').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          privacyModal.classList.add('active');
+        });
       });
-    });
 
-    const videoEl = document.getElementById("reviewVideo");
-    const fallbackEl = document.getElementById("videoFallback");
-    if (videoEl) {
-      videoEl.addEventListener("error", () => {
-        videoEl.style.display = "none";
-        fallbackEl.style.display = "flex";
+      document.querySelectorAll('[data-close-privacy]').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          privacyModal.classList.remove('active');
+          if (!regModal.classList.contains('active')) {
+            document.body.style.overflow = '';
+          }
+        });
       });
-    }
 
-    const regForm = document.getElementById("regForm");
-    const formStatus = document.getElementById("formStatus");
-    const submitBtn = document.getElementById("submitBtn");
-    let isSubmitting = false;
+      [regModal, privacyModal].forEach((modal) => {
+        modal.addEventListener('click', (e) => {
+          if (e.target === modal) {
+            modal.classList.remove('active');
+            if (!regModal.classList.contains('active') && !privacyModal.classList.contains('active')) {
+              document.body.style.overflow = '';
+            }
+          }
+        });
+      });
 
-    regForm.addEventListener("submit", async (e) => {
-      e.preventDefault();
-      if (isSubmitting) return;
+      document.querySelectorAll('.faq-question').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const item = btn.closest('.faq-item');
+          item.classList.toggle('open');
+        });
+      });
 
-      const fullName = document.getElementById("fullName").value.trim();
-      const telegram = document.getElementById("telegram").value.trim();
-      const phone = document.getElementById("phone").value.trim();
-      const email = document.getElementById("email").value.trim();
-      const consent = document.getElementById("consent").checked;
-
-      formStatus.className = "form-status";
-      formStatus.textContent = "";
-
-      if (!fullName || !telegram || !phone || !email) {
-        formStatus.className = "form-status error";
-        formStatus.textContent = "Пожалуйста, заполните все обязательные поля анкеты.";
-        return;
+      function showStatus(type, message) {
+        formStatus.className = 'form-status ' + type;
+        formStatus.textContent = message;
       }
 
-      if (!consent) {
-        formStatus.className = "form-status error";
-        formStatus.textContent = "Необходимо согласиться на обработку персональных данных.";
-        return;
-      }
+      regForm.addEventListener('submit', async (e) => {
+        e.preventDefault();
+        if (isSubmitting) return;
 
-      isSubmitting = true;
-      submitBtn.disabled = true;
-      submitBtn.textContent = "Сохраняем заявку...";
+        const fullName = document.getElementById('fullName').value.trim();
+        const telegram = document.getElementById('telegram').value.trim();
+        const phone = document.getElementById('phone').value.trim();
+        const email = document.getElementById('email').value.trim();
+        const consent = document.getElementById('consent').checked;
 
-      const payload = {
-        event: "Офлайн-мастер-класс 25 декабря 14:00",
-        fullName,
-        telegram,
-        phone,
-        email,
-        submittedAt: new Date().toISOString()
-      };
-
-      try {
-        localStorage.setItem("mazur_offline_25dec_lead", JSON.stringify(payload));
-      } catch (_) {}
-
-      try {
-        if (WEBHOOK_URL) {
-          await fetch(WEBHOOK_URL, {
-            method: "POST",
-            mode: "no-cors",
-            headers: { "Content-Type": "application/json" },
-            body: JSON.stringify(payload)
-          });
+        if (!fullName || fullName.length < 2) {
+          showStatus('error', 'Пожалуйста, укажите фамилию и имя.');
+          return;
         }
-        formStatus.className = "form-status success";
-        formStatus.textContent = "Заявка принята! Переходим на страницу оплаты Robokassa...";
-        setTimeout(() => {
-          window.location.href = ROBOKASSA_URL;
-        }, 700);
-      } catch (err) {
-        formStatus.className = "form-status success";
-        formStatus.textContent = "Переходим на страницу оплаты Robokassa...";
-        setTimeout(() => {
-          window.location.href = ROBOKASSA_URL;
-        }, 700);
-      }
-    });
+        if (!telegram) {
+          showStatus('error', 'Пожалуйста, укажите ваш ник или ссылку в Telegram.');
+          return;
+        }
+        const digits = phone.replace(/\D/g, '');
+        if (digits.length < 10) {
+          showStatus('error', 'Пожалуйста, введите корректный номер телефона.');
+          return;
+        }
+        if (!email || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+          showStatus('error', 'Пожалуйста, введите корректный адрес электронной почты.');
+          return;
+        }
+        if (!consent) {
+          showStatus('error', 'Необходимо подтвердить согласие на обработку персональных данных.');
+          return;
+        }
+
+        isSubmitting = true;
+        submitBtn.disabled = true;
+        submitBtn.textContent = 'Сохраняем заявку...';
+        formStatus.className = 'form-status';
+
+        const payload = {
+          event: 'Офлайн-мастер-класс Алексея Мазура — 9 января 14:00',
+          fullName,
+          telegram,
+          phone,
+          email,
+          submittedAt: new Date().toISOString()
+        };
+
+        try {
+          localStorage.setItem('mazur_reg_last', JSON.stringify(payload));
+        } catch (err) {}
+
+        try {
+          if (WEBHOOK_URL) {
+            await fetch(WEBHOOK_URL, {
+              method: 'POST',
+              mode: 'no-cors',
+              headers: { 'Content-Type': 'application/json' },
+              body: JSON.stringify(payload)
+            });
+          }
+          showStatus('success', 'Анкета принята! Перенаправляем на страницу оплаты Robokassa...');
+          setTimeout(() => {
+            window.location.href = ROBOKASSA_URL;
+          }, 700);
+        } catch (err) {
+          showStatus('error', 'Не удалось отправить данные. Проверьте соединение или перейдите к оплате повторно.');
+          isSubmitting = false;
+          submitBtn.disabled = false;
+          submitBtn.textContent = 'Перейти к оплате 990 ₽';
+        }
+      });
+    })();
   </script>
 </body>
 </html>
